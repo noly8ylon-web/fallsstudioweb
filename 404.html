@@ -257,6 +257,15 @@ html.anim .steps:not(.in){--draw:0}
 
 @media (max-width:1000px){.stage{height:520px;flex-basis:100%}.hero{padding-top:140px}}
 @media (max-width:560px){.stage{height:470px}.site{width:240px}.s3{width:262px;left:4%}.s2{left:22%}.seal{width:118px;height:118px;right:0}.seal .core{inset:30px}.chip1{top:10px}.mq-track{font-size:22px}.hero-mono{font-size:320px}.nav{gap:16px}.nav a.l{display:none}}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:12px;text-decoration:none;animation:waIn .7s 1.5s cubic-bezier(.3,1.4,.5,1) both}
+.wa-ic{position:relative;width:62px;height:62px;border-radius:50%;background:var(--petrol);display:grid;place-items:center;box-shadow:0 14px 30px rgba(11,44,61,.35);border:2px solid #FBF7F2;transition:transform .25s,background .25s}
+.wa-ic::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid var(--petrol);animation:waPulse 2.4s ease-out infinite}
+.wa-float:hover .wa-ic{transform:scale(1.07);background:var(--granate)}
+.wa-tip{background:#FBF7F2;color:var(--ink);font:600 14.5px/1 Inter,sans-serif;padding:12px 16px;border-radius:999px;box-shadow:0 10px 26px rgba(11,44,61,.2);opacity:0;transform:translateX(8px);transition:opacity .25s,transform .25s;pointer-events:none;white-space:nowrap}
+.wa-float:hover .wa-tip,.wa-float:focus-visible .wa-tip{opacity:1;transform:none}
+@keyframes waIn{from{opacity:0;transform:translateY(30px) scale(.6)}}
+@keyframes waPulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+@media (max-width:560px){.wa-float{right:14px;bottom:14px}.wa-ic{width:56px;height:56px}.wa-tip{display:none}}
 @media (prefers-reduced-motion: reduce){
 *,*::before,*::after{animation:none!important;transition:none!important}
 html{scroll-behavior:auto}
@@ -480,6 +489,8 @@ html.anim .reveal{opacity:1;transform:none}
 </div>
 </section>
 
+
+<a class="wa-float" href="https://wa.me/19409905428?text=Hi%2C%20I%27d%20like%20info%20about%20a%20website" target="_blank" rel="noopener" aria-label="Message me on WhatsApp"><span class="wa-tip" aria-hidden="true">Chat on WhatsApp?</span><span class="wa-ic"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.6L3 29l7-2.2c1.8 1 3.9 1.5 6 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 22.9c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.5 0-5.7 4.7-10.3 10.5-10.3s10.5 4.6 10.5 10.3-4.6 10.4-10.3 10.4zm5.8-7.7c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg></span></a>
 <footer><div class="wrap"><span>© 2026 Falls Studio · Web design in English &amp; Spanish for businesses across the U.S.</span><span><a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Service</a></span></div></footer><script>
 (function(){
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
