@@ -222,15 +222,19 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,system-ui,sans-serif}
 <p style="margin: 0; font-size: 18px"><strong>Email:</strong> <a href="mailto:info@fallsstudioweb.com">info@fallsstudioweb.com</a></p>
 <a href="https://wa.me/19409905428" style="align-self: flex-start; background: #0F5257; color: #fff; text-decoration: none; padding: 15px 26px; border-radius: 999px; font-weight: 600">Escríbeme por WhatsApp</a>
 </div>
-<form name="contacto" id="contact-form" action="https://wa.me/19409905428" data-lang="es" style="flex: 1 1 420px; min-width: 0; background: #fff; border: 1px solid #E1E4E2; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<form name="contacto" method="POST" action="https://api.web3forms.com/submit" style="flex: 1 1 420px; min-width: 0; background: #fff; border: 1px solid #E1E4E2; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<input type="hidden" name="access_key" value="a8039611-1405-4df1-9697-861f4be405cd">
+<input type="hidden" name="subject" value="Nuevo contacto desde fallsstudioweb.com">
+<input type="hidden" name="from_name" value="Web Falls Studio">
+<input type="hidden" name="redirect" value="https://fallsstudioweb.com/es/gracias">
+<input type="checkbox" name="botcheck" style="display: none" tabindex="-1" autocomplete="off">
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Nombre<input type="text" name="nombre" required autocomplete="name" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #CBD3D1; border-radius: 10px"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Nombre de tu negocio<input type="text" name="negocio" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #CBD3D1; border-radius: 10px"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Teléfono o WhatsApp<input type="tel" name="telefono" autocomplete="tel" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #CBD3D1; border-radius: 10px"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Email<input type="email" name="email" autocomplete="email" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #CBD3D1; border-radius: 10px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Email<input type="email" name="email" required autocomplete="email" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #CBD3D1; border-radius: 10px"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">¿Qué necesitas?<textarea name="mensaje" rows="3" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #CBD3D1; border-radius: 10px; resize: vertical"></textarea></label>
-<p style="margin: 0; font-size: 13.5px; color: #4B5654">Al enviar se abrirá WhatsApp con tu mensaje ya escrito. Al enviar el formulario aceptas nuestra <a href="/es/privacidad">Política de privacidad</a>.</p>
-<button type="submit" style="font: inherit; font-weight: 600; background: #0F5257; color: #fff; border: 0; padding: 15px; border-radius: 999px; cursor: pointer">Enviar por WhatsApp</button>
-<button type="button" id="send-email" style="font: inherit; font-size: 15px; font-weight: 600; background: none; border: 0; color: #0F5257; text-decoration: underline; cursor: pointer; padding: 4px">Prefiero enviarlo por email</button>
+<p style="margin: 0; font-size: 13.5px; color: #4B5654">Al enviar el formulario aceptas nuestra <a href="/es/privacidad">Política de privacidad</a>.</p>
+<button type="submit" style="font: inherit; font-weight: 600; background: #0F5257; color: #fff; border: 0; padding: 15px; border-radius: 999px; cursor: pointer">Enviar mensaje</button>
 </form>
 </section>
 
@@ -238,14 +242,6 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,system-ui,sans-serif}
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #4B5654"><span>© 2026 Falls Studio · Diseño web en español e inglés para negocios de todo EE. UU.</span><span><a href="/es/privacidad">Política de privacidad</a> · <a href="/es/terminos">Términos del servicio</a></span></div>
 </footer>
 
-</div><script>
-(function(){var f=document.getElementById('contact-form');if(!f)return;var es=f.getAttribute('data-lang')==='es';
-function msg(){var g=function(n){var el=f.elements[n];return el?el.value.trim():''};
-var L=es?['Hola, quiero información sobre una web.','Nombre','Negocio','Teléfono','Email','Mensaje']:['Hi, I would like information about a website.','Name','Business','Phone','Email','Message'];
-var parts=[L[0]];[['nombre',1],['negocio',2],['telefono',3],['email',4],['mensaje',5]].forEach(function(p){var v=g(p[0]);if(v)parts.push(L[p[1]]+': '+v)});return parts.join('\n');}
-f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;window.open('https://wa.me/19409905428?text='+encodeURIComponent(msg()),'_blank','noopener');});
-var b=document.getElementById('send-email');if(b)b.addEventListener('click',function(){if(!f.reportValidity())return;location.href='mailto:info@fallsstudioweb.com?subject='+encodeURIComponent(es?'Contacto desde la web':'Website inquiry')+'&body='+encodeURIComponent(msg());});
-})();
-</script>
+</div>
 </body>
 </html>
