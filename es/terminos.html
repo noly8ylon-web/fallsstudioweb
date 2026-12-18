@@ -27,10 +27,12 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/inter.woff2) format('woff2')}
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/fraunces.woff2) format('woff2')}
+@font-face{font-family:'Fraunces';font-style:italic;font-weight:100 900;font-display:swap;src:url(/fonts/fraunces-italic.woff2) format('woff2')}
 body{margin:0;background:#F7F3EE}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -48,7 +50,7 @@ h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600}
 </header>
 <main style="max-width: 760px; margin: 0 auto; padding: 32px 24px 96px">
 <h1 style="font-size: 44px; line-height: 1.1; margin: 0 0 8px">Términos del servicio</h1>
-<p style="color: #4A5559; margin: 0 0 32px; font-size: 15px">Última actualización: 17 de diciembre de 2026</p>
+<p style="color: #4A5559; margin: 0 0 32px; font-size: 15px">Última actualización: 18 de diciembre de 2026</p>
 <h2 style="font-size: 24px; margin: 36px 0 10px">1. Servicios</h2>
 <p style="margin: 0 0 14px; color: #2E383C">Falls Studio ofrece diseño de páginas web, creación de tiendas online, configuración de fichas de Google Business, mantenimiento web y servicios relacionados. El alcance exacto de cada proyecto es el descrito en el paquete correspondiente de esta web o en un presupuesto por escrito.</p>
 <h2 style="font-size: 24px; margin: 36px 0 10px">2. Precios y oferta de lanzamiento</h2>
