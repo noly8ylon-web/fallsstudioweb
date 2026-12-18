@@ -16,80 +16,140 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F7F6F2}
+body{margin:0;background:#F7F3EE}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-a{color:#0F5257}a:hover{color:#0A3A3D}
-h1,h2,h3{font-family:'Space Grotesk',Inter,system-ui,sans-serif}
+a{color:#0F4C5C}a:hover{color:#0A3640}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Falls Studio", "url": "https://fallsstudioweb.com/", "email": "info@fallsstudioweb.com", "telephone": "+1-940-990-5428", "areaServed": "US", "availableLanguage": ["English", "Spanish"], "description": "Web design and online stores in English and Spanish.", "priceRange": "$$"}</script><script>(function(){try{var p=localStorage.getItem('fs-lang');var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';if(p==='es'||(!p&&n.toLowerCase().indexOf('es')===0)){location.replace('/es/'+location.hash);}}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Falls Studio", "url": "https://fallsstudioweb.com/", "email": "info@fallsstudioweb.com", "telephone": "+1-940-990-5428", "areaServed": "US", "availableLanguage": ["English", "Spanish"], "description": "Web design and online stores in English and Spanish.", "priceRange": "$$"}</script><script>(function(){try{var p=localStorage.getItem('fs-lang');var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';if(p==='es'||(!p&&n.toLowerCase().indexOf('es')===0)){location.replace('/es/'+location.hash);}}catch(e){}})();</script><style>
+.mock-wrap{display:flex;justify-content:center;align-items:center;padding:24px 0}
+.mock-ring{position:absolute;width:min(560px,115%);aspect-ratio:1;left:50%;top:50%;translate:-50% -50%;animation:spin 60s linear infinite;pointer-events:none}
+.mock{position:relative;width:100%;max-width:470px;background:#fff;border-radius:18px;border:1px solid #E6DFD6;box-shadow:0 30px 60px rgba(20,38,43,.16);overflow:hidden}
+.mock-bar{display:flex;align-items:center;gap:7px;padding:13px 16px;background:#EFEAE3}
+.mock-bar .dot{width:11px;height:11px;border-radius:50%}
+.mock-url{margin-left:12px;flex:1;height:22px;border-radius:6px;background:#fff;display:flex;align-items:center;padding:0 10px;font:500 12px Inter,sans-serif;color:#4A5559}
+.url-text{display:inline-block;overflow:hidden;white-space:nowrap;width:15ch;border-right:1.5px solid #0F4C5C;animation:typeurl 10s steps(15) infinite,caret .8s step-end infinite}
+.mock-body{padding:26px;display:flex;flex-direction:column;gap:14px}
+.mock-hero{height:156px;border-radius:12px;background:#0F4C5C;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;padding:22px;animation:fillhero 10s ease infinite}
+.ln{display:block;height:10px;border-radius:5px;background:#E6DFD6;transform-origin:left;animation:grow 10s cubic-bezier(.2,.7,.2,1) infinite}
+.mock-hero .ln1{width:66%;height:18px;background:#FBF1EC;animation-delay:.2s}
+.mock-hero .ln2{width:42%;background:#A9C8CC;animation-delay:.45s}
+.ln3{width:82%;animation-delay:1.3s}.ln4{width:56%;animation-delay:1.5s}
+.mock-btn{position:relative;width:116px;height:32px;border-radius:999px;background:#7B1E2B;animation:pop 10s cubic-bezier(.3,1.6,.5,1) infinite;transform-origin:left center}
+.ripple{position:absolute;left:50%;top:50%;width:40px;height:40px;margin:-20px;border-radius:50%;background:rgba(251,241,236,.7);animation:ripple 10s ease-out infinite}
+.mock-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mc{height:76px;border-radius:10px;animation:rise 10s cubic-bezier(.2,.7,.2,1) infinite}
+.mc1{background:#EFE3D6}.mc2{background:#DDE9EA;animation-delay:.15s}.mc3{background:#F1DCDD;animation-delay:.3s}
+.mock-cursor{position:absolute;left:118px;top:186px;animation:cursor 10s ease-in-out infinite;filter:drop-shadow(0 2px 3px rgba(0,0,0,.25))}
+.mock-toast{position:absolute;right:-6px;bottom:0;display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #E6DFD6;border-radius:14px;padding:12px 16px;font:400 14px/1.35 Inter,sans-serif;color:#14262B;box-shadow:0 16px 36px rgba(20,38,43,.18);animation:toast 10s ease infinite}
+.mock-toast .tick{flex:none;width:28px;height:28px;border-radius:50%;background:#0F4C5C;display:flex;align-items:center;justify-content:center}
+@keyframes typeurl{0%,3%{width:0}16%,92%{width:15ch}100%{width:0}}
+@keyframes caret{50%{border-color:transparent}}
+@keyframes fillhero{0%,10%{background:#ECE7E0}20%,93%{background:#0F4C5C}100%{background:#ECE7E0}}
+@keyframes grow{0%,18%{transform:scaleX(0)}30%,93%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes pop{0%,34%{transform:scale(0)}40%{transform:scale(1.12)}44%,93%{transform:scale(1)}100%{transform:scale(0)}}
+@keyframes rise{0%,38%{opacity:0;transform:translateY(18px)}48%,93%{opacity:1;transform:none}100%{opacity:0;transform:translateY(18px)}}
+@keyframes cursor{0%,46%{opacity:0;transform:translate(170px,150px)}52%{opacity:1}62%{transform:translate(0,0) scale(1)}64%{transform:translate(0,0) scale(.82)}67%,80%{opacity:1;transform:translate(0,0) scale(1)}88%,100%{opacity:0;transform:translate(0,0)}}
+@keyframes ripple{0%,63%{transform:scale(0);opacity:0}64%{opacity:.8}76%,100%{transform:scale(3);opacity:0}}
+@keyframes toast{0%,67%{opacity:0;transform:translateY(14px) scale(.96)}73%,91%{opacity:1;transform:none}97%,100%{opacity:0;transform:translateY(8px)}}
+@keyframes spin{to{rotate:360deg}}
+.marquee{background:#0F4C5C;color:#F7F3EE;overflow:hidden;white-space:nowrap;padding:18px 0;border-top:1px solid #0A3640;border-bottom:1px solid #0A3640}
+.mq-track{display:inline-block;font:italic 500 26px 'Fraunces',Georgia,serif;letter-spacing:.01em;animation:marquee 38s linear infinite}
+.mq-track i{font-style:normal;color:#C9A27E;margin:0 26px}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.scroll-bar{position:fixed;left:0;top:0;height:3px;width:100%;background:#7B1E2B;transform-origin:left;transform:scaleX(0);z-index:50}
+h1 .w{display:inline-block;animation:wordup .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes wordup{from{opacity:0;transform:translateY(.45em);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+html.anim .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+html.anim .reveal.in{opacity:1;transform:none}
+section [style*="flex: 1 1 240px"],section [style*="flex: 1 1 320px"]{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+section [style*="flex: 1 1 240px"]:hover,section [style*="flex: 1 1 320px"]:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(20,38,43,.14)}
+#trabajos [style*="height: 230px"]{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+#trabajos [style*="flex: 1 1 320px"]:hover{box-shadow:none}
+#trabajos [style*="flex: 1 1 320px"]:hover [style*="height: 230px"]{transform:scale(1.03) rotate(-.6deg)}
+a[style*="border-radius: 999px"],button[type="submit"]{transition:transform .2s,box-shadow .2s,filter .2s}
+a[style*="border-radius: 999px"]:hover,button[type="submit"]:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(15,76,92,.25)}
+@media (max-width:560px){.mock-toast{right:8px;bottom:-10px}.mq-track{font-size:20px}}
+@media (prefers-reduced-motion: reduce){
+.mock-ring,.url-text,.mock-hero,.ln,.mock-btn,.ripple,.mc,.mock-cursor,.mock-toast,.mq-track,h1 .w{animation:none!important}
+.ripple,.mock-cursor{display:none}
+html.anim .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
 </head>
 <body>
 
 
-<div style="min-height: 100vh; background: #F7F6F2; color: #16211F; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+<div style="min-height: 100vh; background: #F7F3EE; color: #14262B; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
 
 <header style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="#inicio" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #16211F">
-<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#0F5257"></rect><path d="M10 9v16M10 9h12M10 17h9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"></path></svg>
-<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px">Falls Studio</span>
+<a href="#inicio" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #14262B">
+<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#0F4C5C"></rect><path d="M10 9v16M10 9h12M10 17h9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"></path></svg>
+<span style="font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 22px">Falls Studio</span>
 </a>
 <nav aria-label="Menu" style="display: flex; flex-wrap: wrap; align-items: center; gap: 22px; font-size: 16px">
-<a href="#servicios" style="color: #16211F; text-decoration: none">Services</a>
-<a href="#trabajos" style="color: #16211F; text-decoration: none">Work</a>
-<a href="#precios" style="color: #16211F; text-decoration: none">Pricing</a>
-<div role="group" aria-label="Language / Idioma" style="display: flex; border: 1.5px solid #CBD3D1; border-radius: 999px; padding: 3px"><a href="/es/" hreflang="es" lang="es" onclick="try{localStorage.setItem('fs-lang','es')}catch(e){}" style="text-decoration:none;font-size:14px;font-weight:600;border-radius:999px;padding:6px 12px;color:#16211F">ES</a><a href="/" hreflang="en" lang="en" onclick="try{localStorage.setItem('fs-lang','en')}catch(e){}" style="text-decoration:none;font-size:14px;font-weight:600;border-radius:999px;padding:6px 12px;background:#0F5257;color:#fff">EN</a></div>
-<a href="#contacto" style="background: #0F5257; color: #fff; text-decoration: none; padding: 11px 20px; border-radius: 999px; font-weight: 600">Let&#39;s talk</a>
+<a href="#servicios" style="color: #14262B; text-decoration: none">Services</a>
+<a href="#trabajos" style="color: #14262B; text-decoration: none">Work</a>
+<a href="#precios" style="color: #14262B; text-decoration: none">Pricing</a>
+<div role="group" aria-label="Language / Idioma" style="display: flex; border: 1.5px solid #D3CCC3; border-radius: 999px; padding: 3px"><a href="/es/" hreflang="es" lang="es" onclick="try{localStorage.setItem('fs-lang','es')}catch(e){}" style="text-decoration:none;font-size:14px;font-weight:600;border-radius:999px;padding:6px 12px;color:#14262B">ES</a><a href="/" hreflang="en" lang="en" onclick="try{localStorage.setItem('fs-lang','en')}catch(e){}" style="text-decoration:none;font-size:14px;font-weight:600;border-radius:999px;padding:6px 12px;background:#0F4C5C;color:#fff">EN</a></div>
+<a href="#contacto" style="background: #0F4C5C; color: #fff; text-decoration: none; padding: 11px 20px; border-radius: 999px; font-weight: 600">Let&#39;s talk</a>
 </nav>
 </header>
 
 <section id="inicio" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 88px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
 <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
 <h1 style="margin: 0; font-size: clamp(40px, 5.5vw, 64px); line-height: 1.05; letter-spacing: -0.02em">Websites and online stores that turn visitors into customers.</h1>
-<p style="margin: 0; font-size: 20px; color: #3F4A48; max-width: 540px">I design websites and online stores for businesses across the United States, in English, Spanish or both. Fixed prices, direct communication and no jargon.</p>
+<p style="margin: 0; font-size: 20px; color: #3A4448; max-width: 540px">I design websites and online stores for businesses across the United States, in English, Spanish or both. Fixed prices, direct communication and no jargon.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px">
-<a href="https://wa.me/19409905428" style="background: #0F5257; color: #fff; text-decoration: none; padding: 15px 26px; border-radius: 999px; font-weight: 600">Message me on WhatsApp</a>
-<a href="#precios" style="background: #fff; color: #16211F; text-decoration: none; padding: 15px 26px; border-radius: 999px; font-weight: 600; border: 1.5px solid #CBD3D1">See pricing</a>
+<a href="https://wa.me/19409905428" style="background: #0F4C5C; color: #fff; text-decoration: none; padding: 15px 26px; border-radius: 999px; font-weight: 600">Message me on WhatsApp</a>
+<a href="#precios" style="background: #fff; color: #14262B; text-decoration: none; padding: 15px 26px; border-radius: 999px; font-weight: 600; border: 1.5px solid #D3CCC3">See pricing</a>
 </div>
-<ul style="list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 15px; color: #3F4A48">
+<ul style="list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 15px; color: #3A4448">
 <li>✓ English &amp; Spanish</li><li>✓ Fixed prices</li><li>✓ Mobile-ready</li>
 </ul>
 </div>
-<div style="flex: 1 1 440px; min-width: 0; background: #fff; border-radius: 18px; border: 1px solid #E1E4E2; box-shadow: 0 24px 48px rgba(22,33,31,0.10); overflow: hidden" aria-hidden="true">
-<div style="display: flex; gap: 7px; padding: 14px 16px; background: #EEF0EE"><span style="width: 11px; height: 11px; border-radius: 50%; background: #E2622B"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #E8B23A"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #5FA36A"></span><span style="margin-left: 12px; flex: 1; height: 11px; border-radius: 6px; background: #fff"></span></div>
-<div style="padding: 28px; display: flex; flex-direction: column; gap: 16px">
-<div style="height: 150px; border-radius: 12px; background: #0F5257; display: flex; flex-direction: column; justify-content: flex-end; padding: 22px; gap: 10px"><span style="width: 62%; height: 18px; border-radius: 5px; background: #fff"></span><span style="width: 40%; height: 11px; border-radius: 5px; background: #9CC7C4"></span><span style="width: 110px; height: 30px; border-radius: 999px; background: #E2622B"></span></div>
-<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px"><span style="height: 76px; border-radius: 10px; background: #F1E4D8"></span><span style="height: 76px; border-radius: 10px; background: #E3EEED"></span><span style="height: 76px; border-radius: 10px; background: #F1E4D8"></span></div>
-<span style="width: 80%; height: 10px; border-radius: 5px; background: #E1E4E2"></span><span style="width: 55%; height: 10px; border-radius: 5px; background: #E1E4E2"></span>
+<div class="mock-wrap" style="flex: 1 1 440px; min-width: 0; position: relative">
+<svg class="mock-ring" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="none" stroke="#A9805A" stroke-width="0.6" stroke-dasharray="2 6"></circle><circle cx="100" cy="100" r="80" fill="none" stroke="#7B1E2B" stroke-width="0.4" stroke-dasharray="1 9"></circle></svg>
+<div class="mock" aria-hidden="true">
+<div class="mock-bar"><span class="dot" style="background:#7B1E2B"></span><span class="dot" style="background:#A9805A"></span><span class="dot" style="background:#6F8F7A"></span><span class="mock-url"><span class="url-text">yourbusiness.com</span></span></div>
+<div class="mock-body">
+<div class="mock-hero"><span class="ln ln1"></span><span class="ln ln2"></span><span class="mock-btn"><span class="ripple"></span></span></div>
+<div class="mock-cards"><span class="mc mc1"></span><span class="mc mc2"></span><span class="mc mc3"></span></div>
+<span class="ln ln3"></span><span class="ln ln4"></span>
 </div>
+<svg class="mock-cursor" width="22" height="22" viewBox="0 0 24 24"><path d="M4 2l16 9-7 2-3 7z" fill="#14262B" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"></path></svg>
+</div>
+<div class="mock-toast" aria-hidden="true"><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span><span><strong>New client!</strong><br><span style="color:#57636A">Quote request received</span></span></div>
 </div>
 </section>
 
+<div class="marquee" aria-hidden="true"><div class="mq-track">Web design<i>✦</i>Online stores<i>✦</i>Google &amp; Maps<i>✦</i>English &amp; Spanish<i>✦</i>Fixed prices<i>✦</i>Maintenance<i>✦</i>Web design<i>✦</i>Online stores<i>✦</i>Google &amp; Maps<i>✦</i>English &amp; Spanish<i>✦</i>Fixed prices<i>✦</i>Maintenance<i>✦</i></div></div>
 <section id="servicios" style="background: #fff; padding: 88px 24px">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
 <h2 style="margin: 0; font-size: 40px; line-height: 1.1">Everything your business needs to get found</h2>
-<p style="margin: 0; color: #4B5654">I handle the technical side so you can focus on your business.</p>
+<p style="margin: 0; color: #4A5559">I handle the technical side so you can focus on your business.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div style="flex: 1 1 240px; background: #F7F6F2; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F5257" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"></rect><path d="M3 8h18M8 21h8"></path></svg>
-<h3 style="margin: 0; font-size: 21px">Websites</h3><p style="margin: 0; color: #4B5654; font-size: 16px">Clear, fast websites that look great on phones, with a direct WhatsApp button.</p>
+<div style="flex: 1 1 240px; background: #F7F3EE; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F4C5C" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"></rect><path d="M3 8h18M8 21h8"></path></svg>
+<h3 style="margin: 0; font-size: 21px">Websites</h3><p style="margin: 0; color: #4A5559; font-size: 16px">Clear, fast websites that look great on phones, with a direct WhatsApp button.</p>
 </div>
-<div style="flex: 1 1 240px; background: #F7F6F2; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F5257" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16l-1.5 11h-13z"></path><path d="M9 7a3 3 0 0 1 6 0"></path></svg>
-<h3 style="margin: 0; font-size: 21px">Online stores</h3><p style="margin: 0; color: #4B5654; font-size: 16px">Sell online with Shopify: products, card payments and shipping.</p>
+<div style="flex: 1 1 240px; background: #F7F3EE; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F4C5C" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16l-1.5 11h-13z"></path><path d="M9 7a3 3 0 0 1 6 0"></path></svg>
+<h3 style="margin: 0; font-size: 21px">Online stores</h3><p style="margin: 0; color: #4A5559; font-size: 16px">Sell online with Shopify: products, card payments and shipping.</p>
 </div>
-<div style="flex: 1 1 240px; background: #F7F6F2; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F5257" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
-<h3 style="margin: 0; font-size: 21px">Google &amp; Maps</h3><p style="margin: 0; color: #4B5654; font-size: 16px">I set up and optimize your Google profile so local customers find you.</p>
+<div style="flex: 1 1 240px; background: #F7F3EE; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F4C5C" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
+<h3 style="margin: 0; font-size: 21px">Google &amp; Maps</h3><p style="margin: 0; color: #4A5559; font-size: 16px">I set up and optimize your Google profile so local customers find you.</p>
 </div>
-<div style="flex: 1 1 240px; background: #F7F6F2; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F5257" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"></path><path d="M18 3v4h-4M6 21v-4h4"></path></svg>
-<h3 style="margin: 0; font-size: 21px">Maintenance &amp; social</h3><p style="margin: 0; color: #4B5654; font-size: 16px">I update your website, posts and content every month. You just message me.</p>
+<div style="flex: 1 1 240px; background: #F7F3EE; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F4C5C" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"></path><path d="M18 3v4h-4M6 21v-4h4"></path></svg>
+<h3 style="margin: 0; font-size: 21px">Maintenance &amp; social</h3><p style="margin: 0; color: #4A5559; font-size: 16px">I update your website, posts and content every month. You just message me.</p>
 </div>
 </div>
 </div>
@@ -98,102 +158,102 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,system-ui,sans-serif}
 <section id="trabajos" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
 <h2 style="margin: 0; font-size: 40px; line-height: 1.1">Sample designs</h2>
-<p style="margin: 0; color: #4B5654">Examples of what I can build for businesses like yours.</p>
+<p style="margin: 0; color: #4A5559">Examples of what I can build for businesses like yours.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 24px">
 <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px">
-<div style="height: 230px; border-radius: 16px; background: #B4471A; padding: 26px; display: flex; flex-direction: column; justify-content: space-between" aria-hidden="true"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; color: #FFF4EA">Taquería El Sol</span><div style="display: flex; gap: 10px"><span style="flex: 1; height: 64px; border-radius: 10px; background: #F6C9A8"></span><span style="flex: 1; height: 64px; border-radius: 10px; background: #F6C9A8"></span><span style="flex: 1; height: 64px; border-radius: 10px; background: #F6C9A8"></span></div></div>
-<h3 style="margin: 0; font-size: 19px">Restaurant</h3><p style="margin: 0; color: #4B5654; font-size: 15px">Online menu, hours, map and WhatsApp orders.</p>
+<div style="height: 230px; border-radius: 16px; background: #7B1E2B; padding: 26px; display: flex; flex-direction: column; justify-content: space-between" aria-hidden="true"><span style="font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 26px; color: #FBF1EC">Taquería El Sol</span><div style="display: flex; gap: 10px"><span style="flex: 1; height: 64px; border-radius: 10px; background: #E9C9B8"></span><span style="flex: 1; height: 64px; border-radius: 10px; background: #E9C9B8"></span><span style="flex: 1; height: 64px; border-radius: 10px; background: #E9C9B8"></span></div></div>
+<h3 style="margin: 0; font-size: 19px">Restaurant</h3><p style="margin: 0; color: #4A5559; font-size: 15px">Online menu, hours, map and WhatsApp orders.</p>
 </div>
 <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px">
-<div style="height: 230px; border-radius: 16px; background: #F1E4D8; padding: 26px; display: flex; flex-direction: column; justify-content: space-between" aria-hidden="true"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; color: #5A2E3A">Salón Bella</span><div style="display: flex; flex-direction: column; gap: 8px"><span style="width: 70%; height: 12px; border-radius: 6px; background: #D9B9A8"></span><span style="width: 50%; height: 12px; border-radius: 6px; background: #D9B9A8"></span><span style="width: 120px; height: 34px; border-radius: 999px; background: #5A2E3A"></span></div></div>
-<h3 style="margin: 0; font-size: 19px">Beauty salon</h3><p style="margin: 0; color: #4B5654; font-size: 15px">Services, prices, gallery and appointment booking.</p>
+<div style="height: 230px; border-radius: 16px; background: #F1E4D8; padding: 26px; display: flex; flex-direction: column; justify-content: space-between" aria-hidden="true"><span style="font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 26px; color: #5A2E3A">Salón Bella</span><div style="display: flex; flex-direction: column; gap: 8px"><span style="width: 70%; height: 12px; border-radius: 6px; background: #D9B9A8"></span><span style="width: 50%; height: 12px; border-radius: 6px; background: #D9B9A8"></span><span style="width: 120px; height: 34px; border-radius: 999px; background: #5A2E3A"></span></div></div>
+<h3 style="margin: 0; font-size: 19px">Beauty salon</h3><p style="margin: 0; color: #4A5559; font-size: 15px">Services, prices, gallery and appointment booking.</p>
 </div>
 <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px">
-<div style="height: 230px; border-radius: 16px; background: #1F2E3B; padding: 26px; display: flex; flex-direction: column; justify-content: space-between" aria-hidden="true"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; color: #fff">Reformas Horizonte</span><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px"><span style="height: 52px; border-radius: 10px; background: #3B5266"></span><span style="height: 52px; border-radius: 10px; background: #E8B23A"></span></div></div>
-<h3 style="margin: 0; font-size: 19px">Construction &amp; remodeling</h3><p style="margin: 0; color: #4B5654; font-size: 15px">Past projects, service areas and online quotes.</p>
+<div style="height: 230px; border-radius: 16px; background: #12343D; padding: 26px; display: flex; flex-direction: column; justify-content: space-between" aria-hidden="true"><span style="font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 26px; color: #fff">Reformas Horizonte</span><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px"><span style="height: 52px; border-radius: 10px; background: #2E5560"></span><span style="height: 52px; border-radius: 10px; background: #A9805A"></span></div></div>
+<h3 style="margin: 0; font-size: 19px">Construction &amp; remodeling</h3><p style="margin: 0; color: #4A5559; font-size: 15px">Past projects, service areas and online quotes.</p>
 </div>
 </div>
 </section>
 
-<section id="precios" style="background: #16211F; color: #fff; padding: 88px 24px">
+<section id="precios" style="background: #0E3540; color: #fff; padding: 88px 24px">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
 <div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px">
-<span style="align-self: flex-start; background: #E2622B; color: #16211F; font-weight: 700; font-size: 14px; padding: 7px 16px; border-radius: 999px">Launch offer · first 5 businesses only</span>
+<span style="align-self: flex-start; background: #7B1E2B; color: #FBF1EC; font-weight: 600; letter-spacing: 0.02em; font-size: 14px; padding: 7px 16px; border-radius: 999px">Launch offer · first 5 businesses only</span>
 <h2 style="margin: 0; font-size: 40px; line-height: 1.1; color: #fff">Clear prices, no surprises</h2>
-<p style="margin: 0; color: #C9D2D0">One-time payment: 50% to start and 50% on delivery, or 3 interest-free payments. No hidden fees.</p>
+<p style="margin: 0; color: #C6D3D6">One-time payment: 50% to start and 50% on delivery, or 3 interest-free payments. No hidden fees.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
 
-<div style="flex: 1 1 320px; background: #22302D; color: #fff; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<div style="flex: 1 1 320px; background: #173E48; color: #fff; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
 
 <h3 style="margin: 0; font-size: 23px; color: #fff">Essential</h3>
-<p style="margin: 0; color: #AEBBB8; font-size: 15px">Get your business online.</p>
-<div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 48px; font-weight: 700; line-height: 1">$597</span><span style="font-size: 18px; color: #AEBBB8; text-decoration: line-through">$900</span></div>
-<p style="margin: 0; font-size: 14px; color: #AEBBB8">or 3 interest-free payments of $199</p>
+<p style="margin: 0; color: #B5C6CA; font-size: 15px">Get your business online.</p>
+<div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap"><span style="font-family: 'Fraunces', Georgia, serif; font-size: 48px; font-weight: 700; line-height: 1">$597</span><span style="font-size: 18px; color: #B5C6CA; text-decoration: line-through">$900</span></div>
+<p style="margin: 0; font-size: 14px; color: #B5C6CA">or 3 interest-free payments of $199</p>
 
-<ul style="margin: 0; padding-left: 20px; color: #D6DEDC; font-size: 15.5px; display: flex; flex-direction: column; gap: 7px">
+<ul style="margin: 0; padding-left: 20px; color: #DCE6E8; font-size: 15.5px; display: flex; flex-direction: column; gap: 7px">
 <li>Custom design, no generic templates</li><li>One page: home, services, about, reviews and contact</li><li>Works on phones, tablets and computers</li><li>Copywriting included, in English or Spanish</li><li>WhatsApp and click-to-call buttons</li><li>Google Map and contact form</li><li>Security padlock (SSL) and speed optimization</li><li>Google Search Console setup and basic SEO</li><li>2 rounds of revisions</li><li>Delivered in 1–2 weeks</li>
 </ul>
-<a href="#contacto" style="margin-top: auto; text-align: center; text-decoration: none; padding: 14px; border-radius: 999px; font-weight: 600; background: #fff; color: #16211F">I want this</a>
+<a href="#contacto" style="margin-top: auto; text-align: center; text-decoration: none; padding: 14px; border-radius: 999px; font-weight: 600; background: #fff; color: #14262B">I want this</a>
 </div>
 
-<div style="flex: 1 1 320px; background: #fff; color: #16211F; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-<span style="align-self: flex-start; background: #FCE3D6; color: #8A3510; font-weight: 600; font-size: 13px; padding: 5px 12px; border-radius: 999px">Most popular</span>
-<h3 style="margin: 0; font-size: 23px; color: #16211F">Professional</h3>
-<p style="margin: 0; color: #5B6664; font-size: 15px">Get found on Google and get calls.</p>
-<div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 48px; font-weight: 700; line-height: 1">$1,197</span><span style="font-size: 18px; color: #5B6664; text-decoration: line-through">$1,800</span></div>
-<p style="margin: 0; font-size: 14px; color: #5B6664">or 3 interest-free payments of $399</p>
+<div style="flex: 1 1 320px; background: #fff; color: #14262B; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; background: #EFE3D6; color: #6B4430; font-weight: 600; font-size: 13px; padding: 5px 12px; border-radius: 999px">Most popular</span>
+<h3 style="margin: 0; font-size: 23px; color: #14262B">Professional</h3>
+<p style="margin: 0; color: #57636A; font-size: 15px">Get found on Google and get calls.</p>
+<div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap"><span style="font-family: 'Fraunces', Georgia, serif; font-size: 48px; font-weight: 700; line-height: 1">$1,197</span><span style="font-size: 18px; color: #57636A; text-decoration: line-through">$1,800</span></div>
+<p style="margin: 0; font-size: 14px; color: #57636A">or 3 interest-free payments of $399</p>
 <p style="margin: 4px 0 0; font-weight: 600; font-size: 15.5px">Everything in Essential, plus:</p>
-<ul style="margin: 0; padding-left: 20px; color: #3F4A48; font-size: 15.5px; display: flex; flex-direction: column; gap: 7px">
+<ul style="margin: 0; padding-left: 20px; color: #3A4448; font-size: 15.5px; display: flex; flex-direction: column; gap: 7px">
 <li>Up to 5 pages (home, services, gallery, about, contact)</li><li>Bilingual English + Spanish site, translation included</li><li>Google Business Profile set up and optimized</li><li>Local SEO to rank in your city</li><li>Free .com domain for the first year</li><li>Professional email setup (you@yourbusiness.com)</li><li>Google Analytics connected</li><li>Privacy policy for your website</li><li>3 rounds of revisions and 30 days of free support</li><li>Delivered in 2–3 weeks</li>
 </ul>
-<a href="#contacto" style="margin-top: auto; text-align: center; text-decoration: none; padding: 14px; border-radius: 999px; font-weight: 600; background: #0F5257; color: #fff">I want this</a>
+<a href="#contacto" style="margin-top: auto; text-align: center; text-decoration: none; padding: 14px; border-radius: 999px; font-weight: 600; background: #0F4C5C; color: #fff">I want this</a>
 </div>
 
-<div style="flex: 1 1 320px; background: #22302D; color: #fff; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<div style="flex: 1 1 320px; background: #173E48; color: #fff; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
 
 <h3 style="margin: 0; font-size: 23px; color: #fff">Online Store</h3>
-<p style="margin: 0; color: #AEBBB8; font-size: 15px">Sell your products online.</p>
-<div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 48px; font-weight: 700; line-height: 1">$1,897</span><span style="font-size: 18px; color: #AEBBB8; text-decoration: line-through">$2,900</span></div>
-<p style="margin: 0; font-size: 14px; color: #AEBBB8">or 3 interest-free payments of $632</p>
+<p style="margin: 0; color: #B5C6CA; font-size: 15px">Sell your products online.</p>
+<div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap"><span style="font-family: 'Fraunces', Georgia, serif; font-size: 48px; font-weight: 700; line-height: 1">$1,897</span><span style="font-size: 18px; color: #B5C6CA; text-decoration: line-through">$2,900</span></div>
+<p style="margin: 0; font-size: 14px; color: #B5C6CA">or 3 interest-free payments of $632</p>
 <p style="margin: 4px 0 0; font-weight: 600; font-size: 15.5px">Everything in Professional, plus:</p>
-<ul style="margin: 0; padding-left: 20px; color: #D6DEDC; font-size: 15.5px; display: flex; flex-direction: column; gap: 7px">
+<ul style="margin: 0; padding-left: 20px; color: #DCE6E8; font-size: 15.5px; display: flex; flex-direction: column; gap: 7px">
 <li>Complete Shopify store with your brand</li><li>Up to 30 products uploaded with photos and descriptions</li><li>Card, Apple Pay and Google Pay payments</li><li>Home delivery and in-store pickup</li><li>Sales tax set up for your state</li><li>Order emails in English and Spanish</li><li>Shipping, returns and privacy policies</li><li>1-hour video training session</li><li>60 days of free support</li><li>Delivered in 3–4 weeks</li>
 </ul>
-<a href="#contacto" style="margin-top: auto; text-align: center; text-decoration: none; padding: 14px; border-radius: 999px; font-weight: 600; background: #fff; color: #16211F">I want this</a>
+<a href="#contacto" style="margin-top: auto; text-align: center; text-decoration: none; padding: 14px; border-radius: 999px; font-weight: 600; background: #fff; color: #14262B">I want this</a>
 </div>
 
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 24px">
 <h2 style="margin: 0; font-size: 30px; line-height: 1.2; color: #fff">Maintenance plans</h2>
-<p style="margin: 0; color: #C9D2D0">Keep your website working and bringing in customers every month. No contract: cancel anytime.</p>
+<p style="margin: 0; color: #C6D3D6">Keep your website working and bringing in customers every month. No contract: cancel anytime.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px">
 
-<div style="flex: 1 1 320px; border: 1.5px solid #3A4A47; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap"><h3 style="margin: 0; font-size: 21px; color: #fff">Care</h3><span style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; color: #fff">$79<span style="font-size: 16px; font-weight: 500; color: #AEBBB8">/mo</span></span></div>
-<p style="margin: 0; color: #AEBBB8; font-size: 15px">Your website safe and up to date.</p>
-<ul style="margin: 0; padding-left: 20px; color: #D6DEDC; font-size: 15.5px; display: flex; flex-direction: column; gap: 6px"><li>Updates and backups</li><li>Security and speed checks</li><li>Up to 1 hour of changes per month</li><li>Simple monthly report</li></ul>
+<div style="flex: 1 1 320px; border: 1.5px solid #2F5662; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap"><h3 style="margin: 0; font-size: 21px; color: #fff">Care</h3><span style="font-family: 'Fraunces', Georgia, serif; font-size: 30px; font-weight: 700; color: #fff">$79<span style="font-size: 16px; font-weight: 500; color: #B5C6CA">/mo</span></span></div>
+<p style="margin: 0; color: #B5C6CA; font-size: 15px">Your website safe and up to date.</p>
+<ul style="margin: 0; padding-left: 20px; color: #DCE6E8; font-size: 15.5px; display: flex; flex-direction: column; gap: 6px"><li>Updates and backups</li><li>Security and speed checks</li><li>Up to 1 hour of changes per month</li><li>Simple monthly report</li></ul>
 </div>
 
-<div style="flex: 1 1 320px; border: 1.5px solid #3A4A47; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap"><h3 style="margin: 0; font-size: 21px; color: #fff">Growth</h3><span style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; color: #fff">$199<span style="font-size: 16px; font-weight: 500; color: #AEBBB8">/mo</span></span></div>
-<p style="margin: 0; color: #AEBBB8; font-size: 15px">Your website and social media in good hands.</p>
-<ul style="margin: 0; padding-left: 20px; color: #D6DEDC; font-size: 15.5px; display: flex; flex-direction: column; gap: 6px"><li>Everything in Care</li><li>12 posts per month for Facebook or Instagram</li><li>2 posts per month on your Google profile</li><li>Replies to Google reviews</li><li>Up to 3 hours of changes per month</li></ul>
+<div style="flex: 1 1 320px; border: 1.5px solid #2F5662; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap"><h3 style="margin: 0; font-size: 21px; color: #fff">Growth</h3><span style="font-family: 'Fraunces', Georgia, serif; font-size: 30px; font-weight: 700; color: #fff">$199<span style="font-size: 16px; font-weight: 500; color: #B5C6CA">/mo</span></span></div>
+<p style="margin: 0; color: #B5C6CA; font-size: 15px">Your website and social media in good hands.</p>
+<ul style="margin: 0; padding-left: 20px; color: #DCE6E8; font-size: 15.5px; display: flex; flex-direction: column; gap: 6px"><li>Everything in Care</li><li>12 posts per month for Facebook or Instagram</li><li>2 posts per month on your Google profile</li><li>Replies to Google reviews</li><li>Up to 3 hours of changes per month</li></ul>
 </div>
 
 </div>
-<p style="margin: 0; color: #AEBBB8; font-size: 14.5px">Not included: web hosting (from about $5/mo depending on provider), domain renewal after the first year, and the Shopify subscription, which the business pays directly in its own name. I&#39;ll help you set them up.</p>
+<p style="margin: 0; color: #B5C6CA; font-size: 14.5px">Not included: web hosting (from about $5/mo depending on provider), domain renewal after the first year, and the Shopify subscription, which the business pays directly in its own name. I&#39;ll help you set them up.</p>
 </div>
 </section>
 
 <section style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
 <h2 style="margin: 0; font-size: 40px; line-height: 1.1">It&#39;s that easy</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 32px">
-<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #0F5257">01</span><h3 style="margin: 0; font-size: 21px">We talk</h3><p style="margin: 0; color: #4B5654; font-size: 16px">Tell me about your business by WhatsApp, phone or video call. Free, no obligation.</p></div>
-<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #0F5257">02</span><h3 style="margin: 0; font-size: 21px">I design, you review</h3><p style="margin: 0; color: #4B5654; font-size: 16px">I show you the design and we adjust it until you love it.</p></div>
-<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #0F5257">03</span><h3 style="margin: 0; font-size: 21px">We launch</h3><p style="margin: 0; color: #4B5654; font-size: 16px">Your website goes live and I show you how to use it.</p></div>
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Fraunces', Georgia, serif; font-size: 40px; font-weight: 700; color: #0F4C5C">01</span><h3 style="margin: 0; font-size: 21px">We talk</h3><p style="margin: 0; color: #4A5559; font-size: 16px">Tell me about your business by WhatsApp, phone or video call. Free, no obligation.</p></div>
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Fraunces', Georgia, serif; font-size: 40px; font-weight: 700; color: #0F4C5C">02</span><h3 style="margin: 0; font-size: 21px">I design, you review</h3><p style="margin: 0; color: #4A5559; font-size: 16px">I show you the design and we adjust it until you love it.</p></div>
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Fraunces', Georgia, serif; font-size: 40px; font-weight: 700; color: #0F4C5C">03</span><h3 style="margin: 0; font-size: 21px">We launch</h3><p style="margin: 0; color: #4A5559; font-size: 16px">Your website goes live and I show you how to use it.</p></div>
 </div>
 </section>
 
@@ -201,15 +261,15 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,system-ui,sans-serif}
 <div style="max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
 <h2 style="margin: 0; font-size: 40px; line-height: 1.1">Frequently asked questions</h2>
 
-<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 19px">Do I need to be good with technology?</h3><p style="margin: 0; color: #4B5654; font-size: 16px">No. I take care of everything and walk you through it step by step.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 19px">Do I need to be good with technology?</h3><p style="margin: 0; color: #4A5559; font-size: 16px">No. I take care of everything and walk you through it step by step.</p></div>
 
-<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 19px">Can my website be in English and Spanish?</h3><p style="margin: 0; color: #4B5654; font-size: 16px">Yes. It can be in English, Spanish or both.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 19px">Can my website be in English and Spanish?</h3><p style="margin: 0; color: #4A5559; font-size: 16px">Yes. It can be in English, Spanish or both.</p></div>
 
-<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 19px">Do I own the website and domain?</h3><p style="margin: 0; color: #4B5654; font-size: 16px">Yes. Everything is in your name from day one.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 19px">Do I own the website and domain?</h3><p style="margin: 0; color: #4A5559; font-size: 16px">Yes. Everything is in your name from day one.</p></div>
 
-<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 19px">Can I pay in installments?</h3><p style="margin: 0; color: #4B5654; font-size: 16px">Yes. You can pay in 3 interest-free monthly payments.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 19px">Can I pay in installments?</h3><p style="margin: 0; color: #4A5559; font-size: 16px">Yes. You can pay in 3 interest-free monthly payments.</p></div>
 
-<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 19px">When does the delivery time start?</h3><p style="margin: 0; color: #4B5654; font-size: 16px">Once I receive the deposit plus your texts, photos and logo.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 19px">When does the delivery time start?</h3><p style="margin: 0; color: #4A5559; font-size: 16px">Once I receive the deposit plus your texts, photos and logo.</p></div>
 
 </div>
 </section>
@@ -217,31 +277,50 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,system-ui,sans-serif}
 <section id="contacto" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0; font-size: 40px; line-height: 1.1">Let&#39;s talk about your business</h2>
-<p style="margin: 0; color: #4B5654">Send me a message and I&#39;ll reply with a proposal and a fixed price.</p>
+<p style="margin: 0; color: #4A5559">Send me a message and I&#39;ll reply with a proposal and a fixed price.</p>
 <p style="margin: 8px 0 0; font-size: 18px"><strong>WhatsApp &amp; phone:</strong> <a href="https://wa.me/19409905428">(940) 990-5428</a></p>
 <p style="margin: 0; font-size: 18px"><strong>Email:</strong> <a href="mailto:info@fallsstudioweb.com">info@fallsstudioweb.com</a></p>
-<a href="https://wa.me/19409905428" style="align-self: flex-start; background: #0F5257; color: #fff; text-decoration: none; padding: 15px 26px; border-radius: 999px; font-weight: 600">Message me on WhatsApp</a>
+<a href="https://wa.me/19409905428" style="align-self: flex-start; background: #0F4C5C; color: #fff; text-decoration: none; padding: 15px 26px; border-radius: 999px; font-weight: 600">Message me on WhatsApp</a>
 </div>
-<form name="contacto" method="POST" action="https://api.web3forms.com/submit" style="flex: 1 1 420px; min-width: 0; background: #fff; border: 1px solid #E1E4E2; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<form name="contacto" method="POST" action="https://api.web3forms.com/submit" style="flex: 1 1 420px; min-width: 0; background: #fff; border: 1px solid #E6DFD6; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
 <input type="hidden" name="access_key" value="a8039611-1405-4df1-9697-861f4be405cd">
 <input type="hidden" name="subject" value="Nuevo contacto desde fallsstudioweb.com">
 <input type="hidden" name="from_name" value="Web Falls Studio">
 <input type="hidden" name="redirect" value="https://fallsstudioweb.com/thank-you">
 <input type="checkbox" name="botcheck" style="display: none" tabindex="-1" autocomplete="off">
-<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Name<input type="text" name="nombre" required autocomplete="name" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #CBD3D1; border-radius: 10px"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Business name<input type="text" name="negocio" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #CBD3D1; border-radius: 10px"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Phone or WhatsApp<input type="tel" name="telefono" autocomplete="tel" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #CBD3D1; border-radius: 10px"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Email<input type="email" name="email" required autocomplete="email" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #CBD3D1; border-radius: 10px"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">What do you need?<textarea name="mensaje" rows="3" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #CBD3D1; border-radius: 10px; resize: vertical"></textarea></label>
-<p style="margin: 0; font-size: 13.5px; color: #4B5654">By submitting this form you agree to our <a href="/privacy">Privacy Policy</a>.</p>
-<button type="submit" style="font: inherit; font-weight: 600; background: #0F5257; color: #fff; border: 0; padding: 15px; border-radius: 999px; cursor: pointer">Send message</button>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Name<input type="text" name="nombre" required autocomplete="name" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #D3CCC3; border-radius: 10px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Business name<input type="text" name="negocio" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #D3CCC3; border-radius: 10px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Phone or WhatsApp<input type="tel" name="telefono" autocomplete="tel" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #D3CCC3; border-radius: 10px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">Email<input type="email" name="email" required autocomplete="email" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #D3CCC3; border-radius: 10px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 15px">What do you need?<textarea name="mensaje" rows="3" style="font: inherit; font-weight: 400; padding: 12px 14px; border: 1.5px solid #D3CCC3; border-radius: 10px; resize: vertical"></textarea></label>
+<p style="margin: 0; font-size: 13.5px; color: #4A5559">By submitting this form you agree to our <a href="/privacy">Privacy Policy</a>.</p>
+<button type="submit" style="font: inherit; font-weight: 600; background: #0F4C5C; color: #fff; border: 0; padding: 15px; border-radius: 999px; cursor: pointer">Send message</button>
 </form>
 </section>
 
-<footer style="border-top: 1px solid #E1E4E2; padding: 28px 24px">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #4B5654"><span>© 2026 Falls Studio · Web design in English &amp; Spanish for businesses across the U.S.</span><span><a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Service</a></span></div>
+<footer style="border-top: 1px solid #E6DFD6; padding: 28px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #4A5559"><span>© 2026 Falls Studio · Web design in English &amp; Spanish for businesses across the U.S.</span><span><a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Service</a></span></div>
 </footer>
 
-</div>
+</div><script>
+(function(){
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var bar=document.createElement('div');bar.className='scroll-bar';bar.setAttribute('aria-hidden','true');document.body.appendChild(bar);
+function prog(){var h=document.documentElement;var p=h.scrollTop/((h.scrollHeight-h.clientHeight)||1);bar.style.transform='scaleX('+Math.min(1,Math.max(0,p))+')';}
+addEventListener('scroll',prog,{passive:true});prog();
+if(reduce)return;
+var h1=document.querySelector('h1');
+if(h1){var words=h1.textContent.trim().split(/\s+/);h1.setAttribute('aria-label',h1.textContent.trim());h1.textContent='';
+words.forEach(function(w,i){var s=document.createElement('span');s.className='w';s.setAttribute('aria-hidden','true');s.textContent=w;s.style.animationDelay=(0.12+i*0.09)+'s';h1.appendChild(s);if(i<words.length-1)h1.appendChild(document.createTextNode(' '));});}
+document.documentElement.classList.add('anim');
+var targets=[];
+document.querySelectorAll('section h2, section h2 + p').forEach(function(el){targets.push([el,0]);});
+document.querySelectorAll('section div[style*="flex-wrap: wrap"]').forEach(function(row){if(row.closest('#inicio'))return;Array.prototype.forEach.call(row.children,function(c,i){targets.push([c,i]);});});
+document.querySelectorAll('#contacto > div, #contacto > form').forEach(function(el,i){targets.push([el,i]);});
+if(!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+targets.forEach(function(t){t[0].classList.add('reveal');t[0].style.transitionDelay=(t[1]*0.12)+'s';io.observe(t[0]);});
+})();
+</script>
 </body>
 </html>
