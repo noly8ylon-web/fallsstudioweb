@@ -137,16 +137,11 @@ section{position:relative}
 /* services list */
 .svc{border-top:1px solid var(--line)}
 .svc-row{position:relative;display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1.1fr) 60px;gap:24px;align-items:center;padding:34px 22px;border-bottom:1px solid var(--line);overflow:hidden;isolation:isolate;transition:color .45s}
-.svc-row::before{content:"";position:absolute;inset:0;background:var(--petrol);transform:scaleY(0);transform-origin:bottom;transition:transform .5s cubic-bezier(.2,.7,.2,1);z-index:-1}
-.svc-row:hover::before{transform:scaleY(1)}
-.svc-row:hover{color:var(--ivory)}
-.svc-num{font:italic 500 56px/1 'Fraunces',Georgia,serif;color:var(--granate);transition:color .45s}
-.svc-row:hover .svc-num{color:var(--tan)}
+.svc-row::before{content:"";position:absolute;inset:0;background:var(--petrol);transform:scaleY(0);transform-origin:bottom;transition:transform .5s cubic-bezier(.2,.7,.2,1);z-index:-1}.svc-row:hover::before,.svc-row.act::before{transform:scaleY(1)}.svc-row:hover,.svc-row.act{color:var(--ivory)}
+.svc-num{font:italic 500 56px/1 'Fraunces',Georgia,serif;color:var(--granate);transition:color .45s}.svc-row:hover .svc-num,.svc-row.act .svc-num{color:var(--tan)}
 .svc-row h3{font-size:30px}
-.svc-row p{margin:0;color:var(--muted);transition:color .45s}
-.svc-row:hover p{color:rgba(247,243,238,.8)}
-.svc-arr{justify-self:end;width:52px;height:52px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;transition:transform .45s,background .45s}
-.svc-row:hover .svc-arr{transform:rotate(-45deg);background:var(--granate);border-color:var(--granate)}
+.svc-row p{margin:0;color:var(--muted);transition:color .45s}.svc-row:hover p,.svc-row.act p{color:rgba(247,243,238,.8)}
+.svc-arr{justify-self:end;width:52px;height:52px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;transition:transform .45s,background .45s}.svc-row:hover .svc-arr,.svc-row.act .svc-arr{transform:rotate(-45deg);background:var(--granate);border-color:var(--granate)}
 @media (max-width:760px){.svc-row{grid-template-columns:64px minmax(0,1fr);padding:26px 8px}.svc-row p{grid-column:2}.svc-arr{display:none}.svc-num{font-size:40px}.svc-row h3{font-size:24px}}
 
 /* works */
@@ -368,6 +363,80 @@ footer a{display:inline-block;padding:10px 0}
 }
 @media (max-width:560px){.lang a{padding:13px 15px}footer .wrap{padding-bottom:150px}}
 @media (max-width:400px){.eyebrow{letter-spacing:.1em;font-size:12px;gap:8px}}
+
+
+
+/* ---- sample designs: phone demos ---- */
+.dm-grid{align-items:start}
+.dm-card{background:transparent;box-shadow:none;overflow:visible;display:flex;justify-content:center;padding:6px 0 4px}
+.work:hover .dm-card{box-shadow:none}
+.dm-phone{position:relative;width:272px;height:556px;border-radius:40px;background:#14262B;padding:10px;box-shadow:0 30px 60px rgba(20,38,43,.28),inset 0 0 0 2px #2b3f45;flex:none}
+.dm-notch{position:absolute;top:16px;left:50%;width:86px;height:22px;margin-left:-43px;border-radius:999px;background:#14262B;z-index:3}
+.dm-screen{position:relative;height:100%;border-radius:31px;overflow:hidden;background:#fff}
+.dm-scroll{font:13px/1.4 Inter,sans-serif;color:#14262B;will-change:transform;animation:dmScroll 18s ease-in-out infinite alternate;animation-play-state:paused}
+.dm-run .dm-scroll{animation-play-state:running}
+.dm-work:hover .dm-scroll{animation-play-state:paused}
+@keyframes dmScroll{0%,10%{transform:translateY(0)}90%,100%{transform:translateY(calc(-100% + 536px))}}
+.dm-nav{display:flex;justify-content:space-between;align-items:center;padding:40px 16px 12px}
+.dm-logo{font:600 15px/1 'Fraunces',Georgia,serif}
+.dm-pill{font:600 10px/1 Inter,sans-serif;padding:6px 9px;border-radius:999px;border:1px solid currentColor;opacity:.9}
+.dm-burger{display:flex;flex-direction:column;gap:4px}.dm-burger i{width:18px;height:2px;background:currentColor;border-radius:2px}
+.dm-hero{position:relative;display:flex;flex-direction:column;gap:10px;padding:26px 16px 28px;overflow:hidden}
+.dm-hero.t1{background:linear-gradient(160deg,#6A2E3B 0%,#8E3B3B 55%,#C0603A 100%);color:#FBF1EC;min-height:250px;justify-content:flex-end}
+.dm-sun{position:absolute;right:-40px;top:-30px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,#F3C25A 0 38%,rgba(243,194,90,.25) 39% 60%,transparent 61%)}
+.dm-kicker{font:600 10.5px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+.dm-h{font:600 27px/1.05 'Fraunces',Georgia,serif;position:relative}
+.dm-sub{font-size:12.5px;opacity:.85}
+.dm-btns{display:flex;gap:8px;flex-wrap:wrap}
+.dm-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font:600 12px/1 Inter,sans-serif;padding:10px 14px;border-radius:999px}
+.dm-btn.ghost{border:1.5px solid rgba(251,241,236,.7);color:#FBF1EC}
+.dm-btn.full{display:flex;width:100%;box-sizing:border-box;padding:13px}
+.dm-sec{padding:20px 16px;display:flex;flex-direction:column;gap:10px}
+.dm-sh{font:600 18px/1.1 'Fraunces',Georgia,serif;color:#14262B}
+.dm-menu{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.dm-menu li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px dashed #E2D8CC}
+.dm-menu li span{display:flex;flex-direction:column;gap:2px}.dm-menu b{font-size:13px}.dm-menu small{color:#6b7275;font-size:11px}
+.dm-menu em{font:600 italic 15px/1 'Fraunces',Georgia,serif;color:#6A2E3B}
+.dm-menu.salon em{color:#8A6A4F}
+.dm-rev{align-items:center;text-align:center}.dm-stars{color:#E8A33A;letter-spacing:3px;font-size:16px}
+.dm-q{font:italic 500 16px/1.3 'Fraunces',Georgia,serif;color:#6A2E3B}.dm-rev small{color:#6b7275}
+.dm-map{position:relative;height:120px;border-radius:14px;background:#E7EEF0;background-image:linear-gradient(90deg,rgba(23,74,99,.12) 1px,transparent 1px),linear-gradient(rgba(23,74,99,.12) 1px,transparent 1px),linear-gradient(35deg,transparent 45%,#fff 45% 52%,transparent 52%);background-size:22px 22px,22px 22px,100% 100%}
+.dm-pin{position:absolute;left:50%;top:42%;width:22px;height:22px;margin:-11px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#6A2E3B;box-shadow:0 6px 12px rgba(106,46,59,.4)}
+.dm-muted{color:#6b7275;font-size:11.5px}
+.dm-hero.t2{background:#EFE3D6;padding-top:20px}
+.dm-portrait{align-self:center;position:relative;width:150px;height:170px;border-radius:80px 80px 18px 18px;background:radial-gradient(circle at 70% 20%,rgba(255,255,255,.35),transparent 40%),linear-gradient(165deg,#CBB096,#8A6A4F 55%,#6A2E3B);display:grid;place-items:center;color:#FBF1EC;margin-bottom:6px;box-shadow:0 14px 28px rgba(74,52,38,.25)}
+.dm-portrait svg{width:64px;height:64px}
+.dm-days,.dm-slots{display:flex;gap:6px}
+.dm-days span,.dm-slots span{flex:1;text-align:center;padding:9px 0;border-radius:10px;background:#fff;border:1px solid #E2D8CC;font-size:11px;font-weight:600}
+.dm-slots span{border-radius:999px}
+.dm-days .on,.dm-slots .on{background:#6A2E3B;border-color:#6A2E3B;color:#FBF1EC}
+.dm-gal{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.dm-gal i{height:86px;border-radius:12px;background:linear-gradient(150deg,#E7CFC0,#CBB096)}
+.dm-gal i:nth-child(2){background:linear-gradient(150deg,#6A2E3B,#B56A6A)}.dm-gal i:nth-child(3){background:linear-gradient(150deg,#8A6A4F,#E7CFC0)}.dm-gal i:nth-child(4){background:linear-gradient(150deg,#F3E6DA,#C99B7A)}
+.dm-hero.t3{background:linear-gradient(170deg,#0F3A50,#174A63 60%,#2C6C86);color:#FBF7F2;min-height:240px;justify-content:flex-end}
+.dm-roof{position:absolute;right:-10px;top:14px;width:150px;height:110px;background:linear-gradient(#E8B04A,#E8B04A) 50% 100%/70% 55% no-repeat;opacity:.9;clip-path:polygon(50% 0,100% 45%,88% 45%,88% 100%,12% 100%,12% 45%,0 45%)}
+.dm-stats{display:grid;grid-template-columns:repeat(3,1fr);background:#E8B04A;color:#14262B;text-align:center;padding:12px 6px}
+.dm-stats span{display:flex;flex-direction:column}.dm-stats b{font:600 18px/1.1 'Fraunces',Georgia,serif}.dm-stats small{font-size:10.5px}
+.dm-svc{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dm-svc span{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:12px;border-radius:12px;background:#EEF3F5;color:#174A63}
+.dm-svc small{font-weight:600;font-size:12px;color:#14262B}
+.dm-ba{position:relative;height:120px;border-radius:14px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.dm-ba i:first-child{background:repeating-linear-gradient(45deg,#B9A79A 0 8px,#A8968A 8px 16px)}
+.dm-ba i:nth-child(2){background:linear-gradient(90deg,transparent 0 30%,rgba(23,74,99,.18) 30% 31%,transparent 31% 64%,rgba(23,74,99,.18) 64% 65%,transparent 65%) 0 12px/100% 40px no-repeat,linear-gradient(#F7F3EE 0 10%,#DCE7EC 10% 44%,#F7F3EE 44% 58%,#E8B04A 58% 62%,#FBF7F2 62% 64%,#CBB096 64%)}
+.dm-ba span{position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.1)}
+.dm-ba span::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:13px;color:#174A63}
+.dm-field{display:block;padding:11px 12px;border-radius:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);font-size:12px;color:rgba(251,247,242,.75)}
+.dm-dots,.dm-hint{display:none}
+@media (max-width:900px){
+.dm-grid{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -28px;padding:6px 28px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.dm-grid::-webkit-scrollbar{display:none}
+.dm-grid .work{flex:0 0 82%;max-width:330px;scroll-snap-align:center}
+.dm-dots{display:flex;justify-content:center;gap:8px;margin-top:18px}
+.dm-dots i{width:8px;height:8px;border-radius:999px;background:rgba(20,38,43,.2);transition:width .3s,background .3s}
+.dm-dots i.on{width:24px;background:var(--granate)}
+.dm-hint{display:block;text-align:center;margin:10px 0 0;font:600 12.5px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--brown)}
+}
+@media (prefers-reduced-motion:reduce){.dm-scroll{animation:none}}
 </style>
 <script data-goatcounter="https://fallsstudio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -469,20 +538,29 @@ footer a{display:inline-block;padding:10px 0}
 <section class="sec works" id="trabajos">
 <div class="wrap">
 <div class="sec-head"><div><span class="eyebrow">Sample designs</span><h2 style="margin-top:14px">Websites with <em>their own personality.</em></h2></div><p>Examples of what I can build for businesses like yours.</p></div>
-<div class="work-grid">
-<div class="work"><div class="work-card" aria-hidden="true">
-<div class="site-in" style="background:#6A2E3B;color:#FBF1EC"><div class="ms-nav"><span class="ms-logo">Taquería El Sol</span><span class="ms-links"><b></b><b></b><b></b></span></div><div class="ms-hero" style="padding-bottom:30px"><span class="t" style="font-size:26px">Flavor that stays</span><span class="l" style="width:70%"></span><span class="b" style="background:#C4A88F"></span></div></div>
-<div class="ms-row" style="padding-top:16px;padding-bottom:20px"><span style="background:#EEDFE0;height:80px"></span><span style="background:#EFE3D6;height:80px"></span><span style="background:#EEDFE0;height:80px"></span></div>
-</div><div class="meta"><h3>Restaurant</h3><span class="tag">Online menu</span></div><p>Online menu, hours, map and WhatsApp orders.</p></div>
-<div class="work"><div class="work-card" aria-hidden="true">
-<div style="background:#EFE3D6;color:#4A3426"><div class="ms-nav"><span class="ms-logo">Salón Bella</span><span class="ms-links"><b></b><b></b><b></b></span></div><div class="ms-hero" style="flex-direction:row;align-items:center;gap:16px;padding-bottom:30px"><span style="flex:none;width:92px;height:92px;border-radius:50%;background:#8A6A4F"></span><span style="display:flex;flex-direction:column;gap:8px;flex:1"><span class="t" style="font-size:26px">Your best look</span><span class="l" style="width:85%"></span><span class="b" style="background:#6A2E3B"></span></span></div></div>
-<div class="ms-row" style="padding-top:16px;padding-bottom:20px"><span style="background:#EFE3D6;height:80px"></span><span style="background:#DDE6EE;height:80px"></span><span style="background:#EFE3D6;height:80px"></span></div>
-</div><div class="meta"><h3>Beauty salon</h3><span class="tag">Bookings</span></div><p>Services, prices, gallery and appointment booking.</p></div>
-<div class="work"><div class="work-card" aria-hidden="true">
-<div style="background:#0F3A50;color:#FBF7F2"><div class="ms-nav"><span class="ms-logo">Reformas Horizonte</span><span class="ms-links"><b></b><b></b><b></b></span></div><div class="ms-hero" style="padding-bottom:30px"><span class="t" style="font-size:26px">We build your home</span><span class="l" style="width:70%"></span><span class="b" style="background:#6A2E3B"></span></div></div>
-<div class="ms-row" style="padding-top:16px;padding-bottom:20px"><span style="background:#DDE6EE;height:80px"></span><span style="background:#EFE3D6;height:80px"></span><span style="background:#DDE6EE;height:80px"></span></div>
-</div><div class="meta"><h3>Construction &amp; remodeling</h3><span class="tag">Quotes</span></div><p>Past projects, service areas and online quotes.</p></div>
-</div>
+<div class="work-grid dm-grid"><div class="work dm-work"><div class="work-card dm-card" role="img" aria-label="Sample design: Restaurant"><div class="dm-phone p1"><div class="dm-notch"></div><div class="dm-screen"><div class="dm-scroll">
+<div class="dm-nav" style="background:#6A2E3B;color:#FBF1EC"><span class="dm-logo">Taquería El Sol</span><span class="dm-pill">EN · ES</span></div>
+<div class="dm-hero t1"><span class="dm-sun"></span><span class="dm-kicker">Open today · 11am–10pm</span><span class="dm-h">Authentic Jalisco tacos</span>
+<span class="dm-btns"><span class="dm-btn" style="background:#E8B04A;color:#3A1A10">See menu</span><span class="dm-btn ghost"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg> WhatsApp</span></span></div>
+<div class="dm-sec"><span class="dm-sh">Our menu</span><ul class="dm-menu"><li><span><b>Tacos al pastor</b><small>3 pcs · pineapple & cilantro</small></span><em>$9.50</em></li><li><span><b>Birria with consomé</b><small>Beef, cheese & tortillas</small></span><em>$12.99</em></li><li><span><b>Squash blossom quesadilla</b><small>Handmade tortilla</small></span><em>$8.50</em></li><li><span><b>Horchata</b><small>Large</small></span><em>$3.00</em></li></ul></div>
+<div class="dm-sec dm-rev" style="background:#FBF1EC"><span class="dm-stars">★★★★★</span><span class="dm-q">“Best tacos in town”</span><small>4.9 · Google</small></div>
+<div class="dm-sec"><span class="dm-sh">Find us</span><div class="dm-map"><span class="dm-pin"></span></div><small class="dm-muted">Main St · Pickup & delivery</small></div>
+<div class="dm-sec" style="padding-top:0"><span class="dm-btn full" style="background:#25D366;color:#fff"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg> Order on WhatsApp</span></div></div></div></div></div><div class="meta"><h3>Restaurant</h3><span class="tag">Online menu</span></div><p>Online menu, hours, map and WhatsApp orders.</p></div><div class="work dm-work"><div class="work-card dm-card" role="img" aria-label="Sample design: Beauty salon"><div class="dm-phone p2"><div class="dm-notch"></div><div class="dm-screen"><div class="dm-scroll">
+<div class="dm-nav" style="background:#EFE3D6;color:#4A3426"><span class="dm-logo">Salón Bella</span><span class="dm-burger"><i></i><i></i></span></div>
+<div class="dm-hero t2"><span class="dm-portrait"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1L20 20M8.1 15.9L20 4M14.5 12l.01 0"/></svg></span><span class="dm-kicker" style="color:#8A6A4F">Hair & beauty salon</span><span class="dm-h" style="color:#4A3426">Your best look</span>
+<span class="dm-btn" style="background:#6A2E3B;color:#FBF1EC;align-self:flex-start">Book now</span></div>
+<div class="dm-sec"><span class="dm-sh">Services</span><ul class="dm-menu salon"><li><span><b>Cut & style</b><small>45 min</small></span><em>$45</em></li><li><span><b>Full color</b><small>2 h</small></span><em>$95</em></li><li><span><b>Gel manicure</b><small>1 h</small></span><em>$35</em></li><li><span><b>Event makeup</b><small>1 h</small></span><em>$70</em></li></ul></div>
+<div class="dm-sec" style="background:#F6EEE6"><span class="dm-sh">Pick a day and time</span><div class="dm-days"><span class="">Mon 12</span><span class="on">Tue 13</span><span class="">Wed 14</span><span class="">Thu 15</span></div><div class="dm-slots"><span class="">10:00</span><span class="on">11:30</span><span class="">1:00</span><span class="">4:30</span></div>
+<span class="dm-btn full" style="background:#6A2E3B;color:#FBF1EC;margin-top:12px">Book now</span></div>
+<div class="dm-sec"><span class="dm-sh">Gallery</span><div class="dm-gal"><i></i><i></i><i></i><i></i></div></div></div></div></div></div><div class="meta"><h3>Beauty salon</h3><span class="tag">Bookings</span></div><p>Services, prices, gallery and appointment booking.</p></div><div class="work dm-work"><div class="work-card dm-card" role="img" aria-label="Sample design: Construction & remodeling"><div class="dm-phone p3"><div class="dm-notch"></div><div class="dm-screen"><div class="dm-scroll">
+<div class="dm-nav" style="background:#0F3A50;color:#FBF7F2"><span class="dm-logo">Horizonte</span><span class="dm-pill" style="background:#E8B04A;color:#14262B;border:0">☎ (940)</span></div>
+<div class="dm-hero t3"><span class="dm-roof"></span><span class="dm-h">We build your home</span><span class="dm-sub">Licensed & insured remodeling and new builds</span>
+<span class="dm-btn" style="background:#E8B04A;color:#14262B;align-self:flex-start">Free estimate →</span></div>
+<div class="dm-stats"><span><b>15</b><small>years</small></span><span><b>300+</b><small>projects</small></span><span><b>5★</b><small>Google</small></span></div>
+<div class="dm-sec"><span class="dm-sh">What we do</span><div class="dm-svc"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16v10H4zM4 10l2-5h12l2 5M9 14h6"/></svg><small>Kitchens</small></span><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM6 12V5a2 2 0 0 1 4 0"/></svg><small>Bathrooms</small></span><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12l9-8 9 8M5 10v10h14V10"/></svg><small>Roofing</small></span><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12v6H4zM16 7h3v6h-8v3M11 16v4"/></svg><small>Painting</small></span></div></div>
+<div class="dm-sec"><span class="dm-sh">Before / After</span><div class="dm-ba"><i></i><i></i><span></span></div></div>
+<div class="dm-sec" style="background:#0F3A50;color:#FBF7F2"><span class="dm-sh" style="color:#FBF7F2">Get your estimate</span>
+<span class="dm-field">Type of project</span><span class="dm-field">ZIP code</span><span class="dm-btn full" style="background:#E8B04A;color:#14262B">Send</span></div></div></div></div></div><div class="meta"><h3>Construction & remodeling</h3><span class="tag">Quotes</span></div><p>Past projects, service areas and online quotes.</p></div></div><div class="dm-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div><p class="dm-hint">Swipe to see more →</p>
 </div>
 </section>
 
@@ -661,6 +739,35 @@ if(c&&'IntersectionObserver' in window){
  new IntersectionObserver(function(es){pastHero=!es[0].isIntersecting;upd();}).observe(hero);
  if(contact)new IntersectionObserver(function(es){atContact=es[0].isIntersecting;upd();},{threshold:.05}).observe(contact);
 }
+})();
+</script><script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var io=('IntersectionObserver' in window);
+/* sample phones: run auto-scroll only while visible, offset each one */
+var works=document.querySelectorAll('.dm-work');
+works.forEach(function(w,i){var sc=w.querySelector('.dm-scroll');if(sc)sc.style.animationDelay=(-i*6)+'s';});
+if(io&&!rm){var wio=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('dm-run',e.isIntersecting)})},{threshold:.25});works.forEach(function(w){wio.observe(w)});}
+/* carousel dots */
+var grid=document.querySelector('.dm-grid'),dots=document.querySelectorAll('.dm-dots i');
+if(grid&&dots.length){grid.addEventListener('scroll',function(){var c=grid.children,best=0,bd=1e9,mid=grid.scrollLeft+grid.clientWidth/2;for(var i=0;i<c.length;i++){var d=Math.abs(c[i].offsetLeft+c[i].offsetWidth/2-mid);if(d<bd){bd=d;best=i}}dots.forEach(function(d,i){d.classList.toggle('on',i===best)})},{passive:true});}
+if(rm)return;
+/* price count-up */
+if(io){var pio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;pio.unobserve(e.target);var b=e.target,txt=b.textContent,m=txt.match(/([\d,]+)/);if(!m)return;var end=parseInt(m[1].replace(/,/g,''),10),t0=null;
+function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1100),v=Math.round(end*(1-Math.pow(1-p,3)));b.textContent=txt.replace(m[1],v.toLocaleString('en-US'));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)})},{threshold:.6});
+document.querySelectorAll('.price b').forEach(function(b){if(/\$\d/.test(b.textContent))pio.observe(b)});}
+/* touch devices: no mouse, so animate with scroll and time */
+if(matchMedia('(pointer:fine)').matches)return;
+var hero=document.querySelector('.hero'),stage=document.querySelector('.stage'),rows=document.querySelectorAll('.svc-row'),ticking=false,heroOn=true;
+if(io&&hero)new IntersectionObserver(function(es){heroOn=es[0].isIntersecting;if(heroOn)loop()}).observe(hero);
+var t0=performance.now();
+function loop(){if(!heroOn||!stage)return;var t=(performance.now()-t0)/1000,sy=Math.min(1,scrollY/Math.max(1,hero.offsetHeight));
+ stage.style.setProperty('--mx',(Math.sin(t*.6)*.35).toFixed(3));stage.style.setProperty('--my',(sy*1.4-.2+Math.cos(t*.5)*.12).toFixed(3));
+ hero.style.setProperty('--sx',(50+Math.sin(t*.35)*35).toFixed(1)+'%');hero.style.setProperty('--sy',(40+Math.cos(t*.28)*25).toFixed(1)+'%');
+ requestAnimationFrame(loop)}
+loop();
+function onScroll(){if(ticking)return;ticking=true;requestAnimationFrame(function(){ticking=false;var mid=innerHeight*.5;rows.forEach(function(r){var b=r.getBoundingClientRect();r.classList.toggle('act',b.top<mid&&b.bottom>mid)})})}
+addEventListener('scroll',onScroll,{passive:true});
 })();
 </script><script>
 (function(){
