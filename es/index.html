@@ -366,16 +366,19 @@ footer a{display:inline-block;padding:10px 0}
 
 
 
+
 /* ---- sample designs: phone demos ---- */
 .dm-grid{align-items:start}
 .dm-card{background:transparent;box-shadow:none;overflow:visible;display:flex;justify-content:center;padding:6px 0 4px}
 .work:hover .dm-card{box-shadow:none}
 .dm-phone{position:relative;width:272px;height:556px;border-radius:40px;background:#14262B;padding:10px;box-shadow:0 30px 60px rgba(20,38,43,.28),inset 0 0 0 2px #2b3f45;flex:none}
 .dm-notch{position:absolute;top:16px;left:50%;width:86px;height:22px;margin-left:-43px;border-radius:999px;background:#14262B;z-index:3}
-.dm-screen{position:relative;height:100%;border-radius:31px;overflow:hidden;background:#fff}
-.dm-scroll{font:13px/1.4 Inter,sans-serif;color:#14262B;will-change:transform;animation:dmScroll 18s ease-in-out infinite alternate;animation-play-state:paused}
-.dm-run .dm-scroll{animation-play-state:running}
-.dm-work:hover .dm-scroll{animation-play-state:paused}
+.dm-screen{position:relative;display:block;height:100%;border-radius:31px;overflow:hidden;background:#fff}
+.dm-phone{display:block;text-decoration:none;transition:transform .35s cubic-bezier(.2,.7,.2,1)}.dm-phone:hover{transform:translateY(-6px)}
+.dm-shot{display:block;width:100%;height:auto;will-change:transform;animation:dmScroll 22s ease-in-out infinite alternate;animation-play-state:paused}
+.dm-run .dm-shot{animation-play-state:running}
+.dm-work:hover .dm-shot{animation-play-state:paused}
+.dm-link{display:inline-flex;align-items:center;gap:6px;margin-top:14px;min-height:44px;padding:0 20px;border-radius:999px;background:var(--petrol);color:#FBF7F2;font:600 14.5px/1 Inter,sans-serif;text-decoration:none;transition:background .2s}.dm-link:hover{background:var(--granate)}
 @keyframes dmScroll{0%,10%{transform:translateY(0)}90%,100%{transform:translateY(calc(-100% + 536px))}}
 .dm-nav{display:flex;justify-content:space-between;align-items:center;padding:40px 16px 12px}
 .dm-logo{font:600 15px/1 'Fraunces',Georgia,serif}
@@ -436,7 +439,7 @@ footer a{display:inline-block;padding:10px 0}
 .dm-dots i.on{width:24px;background:var(--granate)}
 .dm-hint{display:block;text-align:center;margin:10px 0 0;font:600 12.5px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--brown)}
 }
-@media (prefers-reduced-motion:reduce){.dm-scroll{animation:none}}
+@media (prefers-reduced-motion:reduce){.dm-shot{animation:none}}
 </style>
 <script data-goatcounter="https://fallsstudio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -538,29 +541,7 @@ footer a{display:inline-block;padding:10px 0}
 <section class="sec works" id="trabajos">
 <div class="wrap">
 <div class="sec-head"><div><span class="eyebrow">Diseños de muestra</span><h2 style="margin-top:14px">Webs con <em>personalidad propia.</em></h2></div><p>Ejemplos de lo que puedo hacer para negocios como el tuyo.</p></div>
-<div class="work-grid dm-grid"><div class="work dm-work"><div class="work-card dm-card" role="img" aria-label="Diseño de muestra: Restaurante"><div class="dm-phone p1"><div class="dm-notch"></div><div class="dm-screen"><div class="dm-scroll">
-<div class="dm-nav" style="background:#6A2E3B;color:#FBF1EC"><span class="dm-logo">Taquería El Sol</span><span class="dm-pill">ES · EN</span></div>
-<div class="dm-hero t1"><span class="dm-sun"></span><span class="dm-kicker">Abierto hoy · 11:00–22:00</span><span class="dm-h">Auténticos tacos de Jalisco</span>
-<span class="dm-btns"><span class="dm-btn" style="background:#E8B04A;color:#3A1A10">Ver menú</span><span class="dm-btn ghost"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg> WhatsApp</span></span></div>
-<div class="dm-sec"><span class="dm-sh">Nuestro menú</span><ul class="dm-menu"><li><span><b>Tacos al pastor</b><small>3 uds · piña y cilantro</small></span><em>$9.50</em></li><li><span><b>Birria con consomé</b><small>Res, queso y tortillas</small></span><em>$12.99</em></li><li><span><b>Quesadilla de flor</b><small>Flor de calabaza</small></span><em>$8.50</em></li><li><span><b>Horchata</b><small>Grande</small></span><em>$3.00</em></li></ul></div>
-<div class="dm-sec dm-rev" style="background:#FBF1EC"><span class="dm-stars">★★★★★</span><span class="dm-q">“Los mejores tacos de la ciudad”</span><small>4.9 · Google</small></div>
-<div class="dm-sec"><span class="dm-sh">Dónde estamos</span><div class="dm-map"><span class="dm-pin"></span></div><small class="dm-muted">Main St · Recogida y entrega</small></div>
-<div class="dm-sec" style="padding-top:0"><span class="dm-btn full" style="background:#25D366;color:#fff"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg> Pedir por WhatsApp</span></div></div></div></div></div><div class="meta"><h3>Restaurante</h3><span class="tag">Menú online</span></div><p>Menú online, horario, mapa y pedidos por WhatsApp.</p></div><div class="work dm-work"><div class="work-card dm-card" role="img" aria-label="Diseño de muestra: Salón de belleza"><div class="dm-phone p2"><div class="dm-notch"></div><div class="dm-screen"><div class="dm-scroll">
-<div class="dm-nav" style="background:#EFE3D6;color:#4A3426"><span class="dm-logo">Salón Bella</span><span class="dm-burger"><i></i><i></i></span></div>
-<div class="dm-hero t2"><span class="dm-portrait"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1L20 20M8.1 15.9L20 4M14.5 12l.01 0"/></svg></span><span class="dm-kicker" style="color:#8A6A4F">Peluquería y estética</span><span class="dm-h" style="color:#4A3426">Tu mejor versión</span>
-<span class="dm-btn" style="background:#6A2E3B;color:#FBF1EC;align-self:flex-start">Reservar cita</span></div>
-<div class="dm-sec"><span class="dm-sh">Servicios</span><ul class="dm-menu salon"><li><span><b>Corte y peinado</b><small>45 min</small></span><em>$45</em></li><li><span><b>Color completo</b><small>2 h</small></span><em>$95</em></li><li><span><b>Manicura gel</b><small>1 h</small></span><em>$35</em></li><li><span><b>Maquillaje de evento</b><small>1 h</small></span><em>$70</em></li></ul></div>
-<div class="dm-sec" style="background:#F6EEE6"><span class="dm-sh">Elige día y hora</span><div class="dm-days"><span class="">Lun 12</span><span class="on">Mar 13</span><span class="">Mié 14</span><span class="">Jue 15</span></div><div class="dm-slots"><span class="">10:00</span><span class="on">11:30</span><span class="">13:00</span><span class="">16:30</span></div>
-<span class="dm-btn full" style="background:#6A2E3B;color:#FBF1EC;margin-top:12px">Reservar cita</span></div>
-<div class="dm-sec"><span class="dm-sh">Galería</span><div class="dm-gal"><i></i><i></i><i></i><i></i></div></div></div></div></div></div><div class="meta"><h3>Salón de belleza</h3><span class="tag">Reservas</span></div><p>Servicios, precios, galería y reserva de citas.</p></div><div class="work dm-work"><div class="work-card dm-card" role="img" aria-label="Diseño de muestra: Construcción y reformas"><div class="dm-phone p3"><div class="dm-notch"></div><div class="dm-screen"><div class="dm-scroll">
-<div class="dm-nav" style="background:#0F3A50;color:#FBF7F2"><span class="dm-logo">Horizonte</span><span class="dm-pill" style="background:#E8B04A;color:#14262B;border:0">☎ (940)</span></div>
-<div class="dm-hero t3"><span class="dm-roof"></span><span class="dm-h">Construimos tu hogar</span><span class="dm-sub">Reformas y obra nueva con licencia y seguro</span>
-<span class="dm-btn" style="background:#E8B04A;color:#14262B;align-self:flex-start">Presupuesto gratis →</span></div>
-<div class="dm-stats"><span><b>15</b><small>años</small></span><span><b>300+</b><small>obras</small></span><span><b>5★</b><small>Google</small></span></div>
-<div class="dm-sec"><span class="dm-sh">Qué hacemos</span><div class="dm-svc"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16v10H4zM4 10l2-5h12l2 5M9 14h6"/></svg><small>Cocinas</small></span><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM6 12V5a2 2 0 0 1 4 0"/></svg><small>Baños</small></span><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12l9-8 9 8M5 10v10h14V10"/></svg><small>Tejados</small></span><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12v6H4zM16 7h3v6h-8v3M11 16v4"/></svg><small>Pintura</small></span></div></div>
-<div class="dm-sec"><span class="dm-sh">Antes / Después</span><div class="dm-ba"><i></i><i></i><span></span></div></div>
-<div class="dm-sec" style="background:#0F3A50;color:#FBF7F2"><span class="dm-sh" style="color:#FBF7F2">Pide tu presupuesto</span>
-<span class="dm-field">Tipo de obra</span><span class="dm-field">Código postal</span><span class="dm-btn full" style="background:#E8B04A;color:#14262B">Enviar</span></div></div></div></div></div><div class="meta"><h3>Construcción y reformas</h3><span class="tag">Presupuestos</span></div><p>Trabajos realizados, zonas de servicio y presupuesto online.</p></div></div><div class="dm-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div><p class="dm-hint">Desliza para ver más →</p>
+<div class="work-grid dm-grid"><div class="work dm-work"><div class="work-card dm-card"><a class="dm-phone" href="/demos/taqueria/" target="_blank" rel="noopener" aria-label="Ver demo: Restaurante"><span class="dm-notch"></span><span class="dm-screen"><img class="dm-shot" src="/demos/shots/taqueria-es.webp" width="252" alt="" loading="lazy" decoding="async"></span></a></div><div class="meta"><h3>Restaurante</h3><span class="tag">Menú online</span></div><p>Menú online, horario, mapa y pedidos por WhatsApp.</p><a class="dm-link" href="/demos/taqueria/" target="_blank" rel="noopener">Ver demo →</a></div><div class="work dm-work"><div class="work-card dm-card"><a class="dm-phone" href="/demos/salon/" target="_blank" rel="noopener" aria-label="Ver demo: Salón de belleza"><span class="dm-notch"></span><span class="dm-screen"><img class="dm-shot" src="/demos/shots/salon-es.webp" width="252" alt="" loading="lazy" decoding="async"></span></a></div><div class="meta"><h3>Salón de belleza</h3><span class="tag">Reservas</span></div><p>Servicios, precios, galería y reserva de citas.</p><a class="dm-link" href="/demos/salon/" target="_blank" rel="noopener">Ver demo →</a></div><div class="work dm-work"><div class="work-card dm-card"><a class="dm-phone" href="/demos/reformas/" target="_blank" rel="noopener" aria-label="Ver demo: Construcción y reformas"><span class="dm-notch"></span><span class="dm-screen"><img class="dm-shot" src="/demos/shots/reformas-es.webp" width="252" alt="" loading="lazy" decoding="async"></span></a></div><div class="meta"><h3>Construcción y reformas</h3><span class="tag">Presupuestos</span></div><p>Trabajos realizados, zonas de servicio y presupuesto online.</p><a class="dm-link" href="/demos/reformas/" target="_blank" rel="noopener">Ver demo →</a></div></div><div class="dm-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div><p class="dm-hint">Desliza para ver más →</p>
 </div>
 </section>
 
@@ -746,7 +727,7 @@ var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var io=('IntersectionObserver' in window);
 /* sample phones: run auto-scroll only while visible, offset each one */
 var works=document.querySelectorAll('.dm-work');
-works.forEach(function(w,i){var sc=w.querySelector('.dm-scroll');if(sc)sc.style.animationDelay=(-i*6)+'s';});
+works.forEach(function(w,i){var sc=w.querySelector('.dm-shot');if(sc)sc.style.animationDelay=(-i*7)+'s';});
 if(io&&!rm){var wio=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('dm-run',e.isIntersecting)})},{threshold:.25});works.forEach(function(w){wio.observe(w)});}
 /* carousel dots */
 var grid=document.querySelector('.dm-grid'),dots=document.querySelectorAll('.dm-dots i');
