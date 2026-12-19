@@ -304,6 +304,44 @@ html.anim .reveal{opacity:1;transform:none}
 }
 @media (prefers-reduced-motion: reduce){.m-cta{transition:none}.form .spin{animation:none}}
 @media (max-width:520px){.logo-mark,.logo-mark img{width:40px;height:40px}}
+
+.cb-launch{position:fixed;right:25px;bottom:98px;z-index:61;width:56px;height:56px;border-radius:50%;border:2px solid #FBF7F2;background:var(--granate);display:grid;place-items:center;cursor:pointer;box-shadow:0 14px 30px rgba(11,44,61,.35);transition:transform .25s,background .25s;animation:waIn .7s 2s cubic-bezier(.3,1.4,.5,1) both}
+.cb-launch:hover,.cb-launch.on{transform:scale(1.07);background:var(--petrol)}
+.cb-launch:focus-visible,.cb-panel button:focus-visible,.cb-panel a:focus-visible,.cb-in:focus-visible{outline:3px solid #CBB096;outline-offset:2px}
+.cb-panel{position:fixed;right:22px;bottom:168px;z-index:62;width:370px;max-width:calc(100vw - 32px);height:min(560px,calc(100vh - 200px));display:flex;flex-direction:column;background:#FBF7F2;border-radius:20px;box-shadow:0 24px 60px rgba(11,44,61,.32);overflow:hidden;font-family:Inter,sans-serif;color:var(--ink);animation:cbIn .28s ease both}
+.cb-panel[hidden]{display:none}
+@keyframes cbIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.cb-head{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 16px;background:var(--petrol);color:#FBF7F2}
+.cb-av{width:40px;height:40px;border-radius:50%;flex:none}
+.cb-ht{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.cb-ht strong{font:600 15px/1.2 Inter,sans-serif}
+.cb-st{font-size:12.5px;color:#CBB096}
+.cb-x{width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#FBF7F2;display:grid;place-items:center;cursor:pointer}
+.cb-x:hover{background:rgba(255,255,255,.12)}
+.cb-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}
+.cb-msg{max-width:88%;padding:11px 14px;border-radius:16px;font-size:14.5px;line-height:1.5;white-space:pre-line}
+.cb-msg.bot{align-self:flex-start;background:#fff;border:1px solid var(--line);border-bottom-left-radius:4px}
+.cb-msg.me{align-self:flex-end;background:var(--petrol);color:#FBF7F2;border-bottom-right-radius:4px}
+.cb-typing{display:flex;gap:5px;padding:14px 16px}
+.cb-typing i{width:7px;height:7px;border-radius:50%;background:#9AA4A6;animation:cbDot 1s infinite}
+.cb-typing i:nth-child(2){animation-delay:.15s}.cb-typing i:nth-child(3){animation-delay:.3s}
+@keyframes cbDot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+.cb-chips{display:flex;flex-wrap:wrap;gap:8px}
+.cb-chip{min-height:40px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--petrol);background:#fff;color:var(--petrol);font:600 13.5px/1.2 Inter,sans-serif;cursor:pointer}
+.cb-chip:hover{background:var(--petrol);color:#FBF7F2}
+.cb-ctas{display:flex;flex-wrap:wrap;gap:8px}
+.cb-cta{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;background:var(--petrol);color:#FBF7F2;text-decoration:none;font:600 14px Inter,sans-serif}
+.cb-cta.wa{background:var(--granate)}
+.cb-cta:hover{filter:brightness(1.12)}
+.cb-form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);background:#fff}
+.cb-in{flex:1;min-width:0;height:44px;padding:0 14px;border:1.5px solid #D3CCC3;border-radius:999px;font:15px Inter,sans-serif;color:var(--ink);background:#FBF7F2}
+.cb-send{width:44px;height:44px;border:0;border-radius:50%;background:var(--granate);display:grid;place-items:center;cursor:pointer;flex:none}
+@media (max-width:760px){
+.cb-launch{right:17px;bottom:82px;width:52px;height:52px}
+.cb-panel{right:8px;left:8px;bottom:8px;width:auto;max-width:none;height:min(620px,calc(100dvh - 16px));border-radius:18px}
+html.cb-open .wa-float,html.cb-open .m-cta,html.cb-open .cb-launch{visibility:hidden}
+}
+@media (prefers-reduced-motion:reduce){.cb-launch,.cb-panel{animation:none}.cb-typing i{animation:none;opacity:.6}}
 </style>
 <script data-goatcounter="https://fallsstudio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -597,6 +635,49 @@ if(c&&'IntersectionObserver' in window){
  new IntersectionObserver(function(es){pastHero=!es[0].isIntersecting;upd();}).observe(hero);
  if(contact)new IntersectionObserver(function(es){atContact=es[0].isIntersecting;upd();},{threshold:.05}).observe(contact);
 }
+})();
+</script><script>
+(function(){
+var D={"title": "Falls Studio assistant", "status": "Usually replies within a few hours", "open": "Open chat", "close": "Close chat", "ph": "Type your question…", "send": "Send", "hello": "Hi! 👋 I'm the Falls Studio assistant. I can tell you about prices, what's included and how we work. What would you like to know?", "menu": [["prices", "💲 Prices"], ["included", "What's included"], ["time", "How long does it take?"], ["pay", "Payment options"], ["store", "Online store"], ["maint", "Maintenance"], ["extras", "Other services"], ["human", "Talk to Manuela"]], "more": "Anything else I can help with?", "fallback": "I'm not sure I understood that one. Manuela can answer you personally, usually within a few hours.", "wa_text": "Hi Manuela! I'm writing from your website. ", "a": {"prices": "Websites are a one-time payment with a fixed price:\n\n• Essential (1 page): $597\n• Professional (up to 5 pages, bilingual, Google profile): $1,197 ← most popular\n• Online Store (Shopify, up to 30 products): $1,897\n\nAll of them can be split into 3 interest-free payments.", "included": "Every website includes custom design (no generic templates), copywriting, mobile-friendly layout, WhatsApp and call buttons, contact form, SSL padlock, speed optimization and basic SEO.\n\nProfessional adds up to 5 pages, English + Spanish, Google Business Profile, local SEO, a free .com domain for the first year and professional email.", "time": "• Essential: 1–2 weeks\n• Professional: 2–3 weeks\n• Online Store: 3–4 weeks\n\nThe clock starts once I have your content (logo, photos, basic info). Don't have them? I'll help you with that.", "pay": "50% to start and 50% on delivery, or 3 interest-free payments (e.g. 3 × $399 for Professional). No hidden fees, and you get a fixed quote before we start.", "store": "The Online Store package ($1,897) is a complete Shopify store with your brand: up to 30 products uploaded, card / Apple Pay / Google Pay, delivery and pickup, sales tax for your state, order emails in English and Spanish, policies, a 1-hour training and 60 days of free support.\n\nThe Shopify subscription is paid directly by your business.", "maint": "Optional monthly plans, no contract:\n\n• Care — $79/mo: updates, backups, security and speed checks, up to 1 hour of changes.\n• Growth — $199/mo: everything in Care plus 12 social media posts, 2 Google posts and replies to your Google reviews.", "extras": "À la carte services:\n\n• Social media management — from $299/mo\n• Google Maps profile — $199\n• Google or Meta ads — $299 + from $199/mo\n• Logo & brand kit — from $249\n• Email marketing — from $249\n• Translation & copywriting — from $49/page\n• Website audit — $99", "lang": "Yes! I work in English and Spanish. The Professional and Online Store packages include a bilingual website with translation adapted to your customers, not word-for-word.", "hosting": "Not included: hosting (from about $5/mo), domain renewal after the first year and the Shopify subscription. They're in your business's name, so you own everything, and I'll help you set them up.", "where": "Falls Studio works 100% online with businesses all across the United States. We meet by video call, WhatsApp or email, whatever is easiest for you.", "seo": "Every site comes with basic SEO and Google Search Console. Professional adds local SEO and your Google Business Profile so you show up when people search in your city.", "human": "Happy to connect you with Manuela. Choose how you'd like to reach her:"}, "kw": [["human", ["talk", "human", "person", "manuela", "call me", "contact", "whatsapp", "phone", "email me", "email you", "quote", "appointment", "meeting"]], ["store", ["store", "shop", "shopify", "ecommerce", "e-commerce", "sell", "products"]], ["maint", ["maintenance", "maintain", "update", "monthly", "care", "growth plan"]], ["pay", ["pay", "payment", "installment", "deposit", "financ", "split"]], ["time", ["how long", "time", "weeks", "deadline", "fast", "when", "deliver"]], ["hosting", ["hosting", "domain", "renew", "server"]], ["lang", ["spanish", "bilingual", "english", "language", "translat"]], ["where", ["where", "located", "location", "texas", "remote", "online", "city"]], ["seo", ["seo", "google search", "rank", "found on google"]], ["extras", ["social", "instagram", "facebook", "ads", "logo", "brand", "email marketing", "audit", "maps"]], ["included", ["include", "what do i get", "features", "pages"]], ["prices", ["price", "cost", "how much", "pricing", "budget", "$", "cheap", "expensive"]]], "cta_wa": "WhatsApp", "cta_form": "Contact form", "cta_mail": "Email"},WA='https://wa.me/19409905428?text=',MAIL='info@fallsstudioweb.com';
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e}
+function gc(p){try{window.goatcounter&&goatcounter.count&&goatcounter.count({path:p,event:true})}catch(e){}}
+var btn=el('button','cb-launch');btn.type='button';btn.setAttribute('aria-label',D.open);btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-controls','cb-panel');
+btn.innerHTML='<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FBF7F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01" stroke-width="2.6"/></svg>';
+var p=el('section','cb-panel');p.id='cb-panel';p.setAttribute('role','dialog');p.setAttribute('aria-label',D.title);p.hidden=true;
+var hd=el('div','cb-head');var av=el('img','cb-av');av.src='/logo-icon-96.png';av.alt='';av.width=40;av.height=40;
+var ht=el('div','cb-ht');ht.appendChild(el('strong',null,D.title));var st=el('span','cb-st',D.status);ht.appendChild(st);
+var x=el('button','cb-x');x.type='button';x.setAttribute('aria-label',D.close);x.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+hd.appendChild(av);hd.appendChild(ht);hd.appendChild(x);
+var log=el('div','cb-log');log.setAttribute('role','log');log.setAttribute('aria-live','polite');
+var f=el('form','cb-form');var inp=el('input','cb-in');inp.type='text';inp.placeholder=D.ph;inp.setAttribute('aria-label',D.ph);inp.maxLength=300;inp.autocomplete='off';
+var sb=el('button','cb-send');sb.type='submit';sb.setAttribute('aria-label',D.send);sb.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FBF7F2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+f.appendChild(inp);f.appendChild(sb);p.appendChild(hd);p.appendChild(log);p.appendChild(f);
+document.body.appendChild(p);document.body.appendChild(btn);
+var started=false,topic='';
+function scroll(){log.scrollTop=log.scrollHeight}
+function msg(text,who){var m=el('div','cb-msg '+(who||'bot'),text);log.appendChild(m);scroll();return m}
+function chips(list){var w=el('div','cb-chips');list.forEach(function(c){var b=el('button','cb-chip',c[1]);b.type='button';b.onclick=function(){w.remove();msg(c[1],'me');answer(c[0])};w.appendChild(b)});log.appendChild(w);scroll()}
+function contact(){var w=el('div','cb-ctas');
+ var a=el('a','cb-cta wa',D.cta_wa);a.href=WA+encodeURIComponent(D.wa_text+(topic?'('+topic+') ':''));a.target='_blank';a.rel='noopener';a.onclick=function(){gc('chat-whatsapp')};
+ var b=el('a','cb-cta',D.cta_form);b.href='#contacto';b.onclick=function(){gc('chat-form');close()};
+ var c=el('a','cb-cta',D.cta_mail);c.href='mailto:'+MAIL;c.onclick=function(){gc('chat-email')};
+ w.appendChild(a);w.appendChild(b);w.appendChild(c);log.appendChild(w);scroll()}
+function typing(cb){var t=el('div','cb-msg bot cb-typing');t.innerHTML='<i></i><i></i><i></i>';t.setAttribute('aria-hidden','true');log.appendChild(t);scroll();setTimeout(function(){t.remove();cb()},rm?0:650)}
+function label(k){for(var i=0;i<D.menu.length;i++)if(D.menu[i][0]===k)return D.menu[i][1].replace(/^\W+\s*/,'');return ''}
+function show(m){setTimeout(function(){log.scrollTop=Math.max(0,m.offsetTop-log.offsetTop-12)},0)}
+function answer(k){if(k!=='human'&&k!=='fallback'&&label(k))topic=label(k);gc('chat-'+k);typing(function(){
+ if(k==='human'){msg(D.a.human);contact();return}
+ if(k==='fallback'){msg(D.fallback);contact();setTimeout(function(){msg(D.more);chips(D.menu)},rm?0:400);return}
+ var m=msg(D.a[k]);setTimeout(function(){msg(D.more);chips(D.menu.filter(function(c){return c[0]!==k}));show(m)},rm?0:500)})}
+function match(q){q=q.toLowerCase();for(var i=0;i<D.kw.length;i++){var r=D.kw[i];for(var j=0;j<r[1].length;j++){if(q.indexOf(r[1][j])>-1)return r[0]}}return 'fallback'}
+function open(){p.hidden=false;btn.setAttribute('aria-expanded','true');btn.classList.add('on');document.documentElement.classList.add('cb-open');
+ if(!started){started=true;gc('chat-open');msg(D.hello);chips(D.menu)}
+ setTimeout(function(){(window.innerWidth>760?inp:x).focus()},30)}
+function close(){p.hidden=true;btn.setAttribute('aria-expanded','false');btn.classList.remove('on');document.documentElement.classList.remove('cb-open');btn.focus()}
+btn.onclick=function(){p.hidden?open():close()};x.onclick=close;
+p.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+f.onsubmit=function(e){e.preventDefault();var q=inp.value.trim();if(!q)return;inp.value='';log.querySelectorAll('.cb-chips').forEach(function(c){c.remove()});msg(q,'me');answer(match(q))};
 })();
 </script>
 </body>
